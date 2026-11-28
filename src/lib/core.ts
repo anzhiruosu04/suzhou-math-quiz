@@ -315,11 +315,10 @@ const SUP: Record<string, string> = {
 
 /** 归一化：全角→半角、去空格、统一运算符、上标→^n */
 export function norm(input: string): string {
-  let s = input.normalize('NFKC')
-  s = s.replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹₀₁₂₃₄₅₆₇₈₉]+/g, (m) => {
-    const digits = [...m].map((c) => SUP[c]).join('')
-    return '^' + digits
-  })
+  // 必须在 NFKC 之前：NFKC 会把 ⁵ 直接拆成普通数字，丢掉"上标"这一信息
+  let s = input.replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹]+/g, (m) => '^' + [...m].map((c) => SUP[c]).join(''))
+  s = s.replace(/[₀₁₂₃₄₅₆₇₈₉]+/g, (m) => [...m].map((c) => SUP[c]).join(''))
+  s = s.normalize('NFKC')
   s = s
     .replace(/[×✕✖]/g, '*')
     .replace(/[÷∕]/g, '/')
@@ -338,6 +337,14 @@ export function norm(input: string): string {
     .replace(/^['"`]+|['"`]+$/g, '')
     .replace(/\s+/g, '')
     .toLowerCase()
+  // 不等号统一（>= 与 ≥、<= 与 ≤）
+  s = s
+    .replace(/>=/g, '≥')
+    .replace(/⩾/g, '≥')
+    .replace(/≧/g, '≥')
+    .replace(/<=/g, '≤')
+    .replace(/⩽/g, '≤')
+    .replace(/≦/g, '≤')
   s = s.replace(/^(故答案为|答案是|答案[:：]?)/, '')
   s = s.replace(/[;；]$/, '')
   return s
@@ -427,10 +434,11 @@ function variants(a: string): string[] {
 }
 
 /** 判断填空题答案是否正确 */
-export function checkBlank(input: string, answer: string): boolean {
+export function checkBlank(input: string, answer: string | Answer): boolean {
+  const target = typeof answer === 'string' ? answer : answer.value || answer.raw
   const user = norm(input)
   if (!user) return false
-  for (const cand of variants(norm(answer))) {
+  for (const cand of variants(norm(target))) {
     if (user === cand) return true
     for (const v of variants(user)) {
       if (v === cand) return true

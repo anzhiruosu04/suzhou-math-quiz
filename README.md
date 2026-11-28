@@ -46,7 +46,17 @@ npm run build      # 产物在 site/dist
 
 ## 部署
 
-推送到 `main` 后由 `.github/workflows/deploy.yml` 自动构建并发布到 GitHub Pages（Settings → Pages → Source 选 GitHub Actions）。
+线上站点部署在 `gh-pages` 分支（Pages → Source: Deploy from a branch → `gh-pages` / root）：
+
+```bash
+cd site
+npm run build
+# 把 site/dist 推到 gh-pages 分支（仓库根目录 tools/publish.py 会自动完成构建 + 推送）
+python ../tools/publish.py
+```
+
+`main` 分支只放源码与题库数据，`gh-pages` 分支放构建产物。两者都由同一套源码生成：改完题目后先在根目录跑 `python tools/build_data.py` 重新生成 `site/src/data/questions.json`，再执行上面的发布命令。
+
 
 ## 说明
 
