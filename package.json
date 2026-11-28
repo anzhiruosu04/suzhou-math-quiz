@@ -7,7 +7,11 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test": "node scripts/state_test.mjs . && node scripts/judge_test.mjs . && node scripts/ssr_smoke.mjs .",
+    "test:state": "node scripts/state_test.mjs .",
+    "test:judge": "node scripts/judge_test.mjs .",
+    "test:render": "node scripts/ssr_smoke.mjs ."
   },
   "dependencies": {
     "react": "^19.3.1",

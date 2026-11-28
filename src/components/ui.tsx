@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import type { Question } from '../lib/core'
-import { cropSrc, pageSrc, pdfHref, typeLabel, checkBlank, norm } from '../lib/core'
+import { cropSrc, pageSrc, pdfHref, typeLabel, checkBlank, letterOf } from '../lib/core'
 
 /* ------------------------------------------------------------------ */
 /*  zoomable image                                                     */
@@ -245,6 +245,8 @@ export function Feedback({
 export interface CardResult {
   result: 'right' | 'wrong' | 'partial'
   input: string
+  /** 用户手动改判为对（而不是重新作答），调用方应改判而不是再记一次作答 */
+  override?: boolean
 }
 
 export function PracticeCard({
@@ -285,7 +287,7 @@ export function PracticeCard({
     }
     if (isChoice) {
       if (!selected) return
-      const ok = selected === q.answer.raw.toUpperCase()
+      const ok = selected === letterOf(q)
       setState(ok ? 'right' : 'wrong')
       setRevealed(true)
       onResult({ result: ok ? 'right' : 'wrong', input: selected })
@@ -308,17 +310,17 @@ export function PracticeCard({
   const override = () => {
     setState('right')
     setSelfMarked(true)
-    onResult({ result: 'right', input: isChoice ? (selected ?? '') : text })
+    onResult({ result: 'right', input: isChoice ? (selected ?? '') : text, override: true })
   }
 
   const marks = useMemo(() => {
     const m: Record<string, Mark> = {}
     if (revealed && isChoice) {
-      m[q.answer.raw.toUpperCase()] = 'right'
-      if (selected && selected !== q.answer.raw.toUpperCase()) m[selected] = 'wrong'
+      m[letterOf(q)] = 'right'
+      if (selected && selected !== letterOf(q)) m[selected] = 'wrong'
     }
     return m
-  }, [revealed, isChoice, q.answer.raw, selected])
+  }, [revealed, isChoice, q, selected])
 
   const answered = state !== 'idle'
 
@@ -468,4 +470,3 @@ export function ScoreRing({ value, total }: { value: number; total: number }) {
   )
 }
 
-export const normalizeForDisplay = norm

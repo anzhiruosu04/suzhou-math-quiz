@@ -9,6 +9,9 @@ export interface Answer {
   value: string
 }
 
+/** 选择题的标准选项字母（统一大写，兼容 raw 带说明的脏数据） */
+export const letterOf = (q: { answer: Answer }) => (q.answer.value || q.answer.raw).trim().toUpperCase()
+
 export interface QuestionImage {
   src: string
   page: number
@@ -173,8 +176,18 @@ export function record(qid: string, result: Result) {
   })
 }
 
-export function toggleStar(qid: string) {
+/** 「我其实写对了」：把最近一次判定改判为对，同时修正计数，避免重复记一次作答 */
+export function amend(qid: string) {
   update((s) => {
+    const st = s.q[qid]
+    if (!st || st.last === 'right') return
+    if (st.last === 'wrong') st.wrong = Math.max(0, st.wrong - 1)
+    st.right += 1
+    st.last = 'right'
+  })
+}
+
+export function toggleStar(qid: string) {  update((s) => {
     const st = s.q[qid] ?? { seen: 0, right: 0, wrong: 0, at: 0 }
     st.star = !st.star
     s.q[qid] = st
@@ -193,6 +206,14 @@ export function saveExam(rec: ExamRecord) {
   update((s) => {
     s.exams.unshift(rec)
     s.exams = s.exams.slice(0, 50)
+  })
+}
+
+/** 交卷后自评解答题会改动分数，用它把最新成绩写回同一条记录 */
+export function updateExam(id: string, patch: Partial<ExamRecord>) {
+  update((s) => {
+    const rec = s.exams.find((e) => e.id === id)
+    if (rec) Object.assign(rec, patch)
   })
 }
 

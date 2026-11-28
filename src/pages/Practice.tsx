@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
 import {
+  amend,
   buildRandomSession,
   buildStarSession,
   buildTopicSession,
@@ -166,7 +167,8 @@ export default function Practice({ route }: { route: Route }) {
         onNext={goNext}
         onResult={(res) => {
           setResults((r) => ({ ...r, [q.id]: res.result }))
-          if (!results[q.id]) record(q.id, res.result)
+          if (res.override) amend(q.id)
+          else if (!results[q.id]) record(q.id, res.result)
         }}
       />
     </div>

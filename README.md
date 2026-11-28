@@ -42,7 +42,14 @@ cd site
 npm install
 npm run dev        # http://localhost:5173
 npm run build      # 产物在 site/dist
+npm test           # 判分 / 进度状态机 / 全部路由 SSR 渲染
 ```
+
+`npm test` 跑三个脚本（都在 `site/scripts/`）：
+
+- `state_test.mjs`：错题本、收藏、统计、六种组卷、模考记录、导入导出、改判幂等；
+- `judge_test.mjs`：填空题判分用例（等价式如 `a²+ab` 与 `a(a+b)` 判为不等价，走界面「我其实写对了」）；
+- `ssr_smoke.mjs`：用 Vite SSR 渲染 13 条路由，防止改坏页面。
 
 ## 部署
 

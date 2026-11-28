@@ -4,6 +4,7 @@ import {
   checkBlank,
   record,
   saveExam,
+  updateExam,
   typeLabel,
   yearQuestions,
   yearTotal,
@@ -37,6 +38,7 @@ export default function Exam({ route }: { route: Route }) {
   const [now, setNow] = useState(Date.now())
   const submittedRef = useRef(false)
   const [result, setResult] = useState<{ at: number; used: number } | null>(null)
+  const [examId, setExamId] = useState('')
 
   const qs = useMemo(() => yearQuestions(year), [year])
   const total = useMemo(() => yearTotal(year), [year])
@@ -60,8 +62,9 @@ export default function Exam({ route }: { route: Route }) {
       const filled = q.type === 'choice' ? !!a?.choice : !!a?.text?.trim()
       if (!filled) blank += 1
       if (q.type === 'solution') continue
+      const key = (q.answer.value || q.answer.raw).toUpperCase()
       if (q.type === 'choice') {
-        if (a?.choice && a.choice === q.answer.raw.toUpperCase()) {
+        if (a?.choice && a.choice === key) {
           auto += q.score
           right += 1
         } else if (a?.choice) wrong += 1
@@ -83,15 +86,18 @@ export default function Exam({ route }: { route: Route }) {
       if (q.type === 'solution') continue
       const a = answers[q.id]
       if (!a) continue
-      if (q.type === 'choice' && a.choice) record(q.id, a.choice === q.answer.raw.toUpperCase() ? 'right' : 'wrong')
+      if (q.type === 'choice' && a.choice)
+        record(q.id, a.choice === (q.answer.value || q.answer.raw).toUpperCase() ? 'right' : 'wrong')
       if (q.type === 'blank' && a.text && q.answer.kind === 'value')
         record(q.id, checkBlank(a.text, q.answer.value || q.answer.raw) ? 'right' : 'wrong')
     }
     const at = Date.now()
+    const id = `${year}-${at}`
     setResult({ at, used: used || DURATION_MS })
+    setExamId(id)
     setPhase('result')
     saveExam({
-      id: `${year}-${at}`,
+      id,
       year,
       at,
       score: grade.score,
@@ -102,6 +108,13 @@ export default function Exam({ route }: { route: Route }) {
       usedMs: used || DURATION_MS,
     })
   }
+
+  /* 自评解答题后把最新总分写回同一条模考记录 */
+  useEffect(() => {
+    if (phase !== 'result' || !examId) return
+    updateExam(examId, { score: grade.score, right: grade.right, wrong: grade.wrong, blank: grade.blank })
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [examId, grade.score, grade.right, grade.wrong, grade.blank, phase])
 
   useEffect(() => {
     if (phase === 'run' && remain <= 0) submit()
@@ -203,7 +216,7 @@ export default function Exam({ route }: { route: Route }) {
                     <span className="muted"> · {q.score} 分</span>
                   </div>
                   <div className="row" style={{ gap: 4 }}>
-                    {[0, Math.round(q.score / 2), q.score].map((v, i) => (
+                    {[0, Math.floor(q.score / 2), q.score].map((v, i) => (
                       <button
                         key={i}
                         className={`btn small ${(selfScores[q.id] ?? 0) === v ? 'primary' : ''}`}
