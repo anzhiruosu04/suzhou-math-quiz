@@ -1,0 +1,197 @@
+{
+  "2026-01": {
+    "stem": "-2 的相反数为(    )",
+    "options": [
+      {"key": "A", "text": "2"},
+      {"key": "B", "text": "-2"},
+      {"key": "C", "text": "1/2"},
+      {"key": "D", "text": "-1/2"}
+    ],
+    "figure": false,
+    "crop": {"page": 1, "x0": 0.02, "x1": 0.99, "y0": 0.152, "y1": 0.210},
+    "answer": "A",
+    "stemQuality": "verified"
+  },
+  "2026-02": {
+    "stem": "根据苏州市统计局公报显示，截止 2025 年末，苏州市常住人口约 1305 万人，比上年末增长 0.5%，常住人口城镇化率达 82.9%，比上年提高 0.2 个百分点．数据“13050000”用科学记数法可表示为(    )",
+    "options": [
+      {"key": "A", "text": "1.305×10⁶"},
+      {"key": "B", "text": "13.05×10⁶"},
+      {"key": "C", "text": "1.305×10⁷"},
+      {"key": "D", "text": "13.05×10⁷"}
+    ],
+    "figure": false,
+    "crop": {"page": 1, "x0": 0.02, "x1": 0.99, "y0": 0.218, "y1": 0.290},
+    "answer": "C",
+    "stemQuality": "verified"
+  },
+  "2026-03": {
+    "stem": "下列硬纸片可以沿虚线折叠成长方体纸盒的是(    )",
+    "options": [
+      {"key": "A", "text": "（展开图 A）"},
+      {"key": "B", "text": "（展开图 B）"},
+      {"key": "C", "text": "（展开图 C）"},
+      {"key": "D", "text": "（展开图 D）"}
+    ],
+    "figure": true,
+    "crop": {"page": 1, "x0": 0.02, "x1": 0.99, "y0": 0.296, "y1": 0.598},
+    "answer": "B",
+    "answerNote": "四个选项均为展开图，选项内容只在图中；D 带一个拐角，B 为 1-4-1 型可折成长方体",
+    "stemQuality": "verified"
+  },
+  "2026-04": {
+    "stem": "一组数据 2，m，3，3，5 的平均数为 3，则 m 的值为(    )",
+    "options": [
+      {"key": "A", "text": "5"},
+      {"key": "B", "text": "4"},
+      {"key": "C", "text": "3"},
+      {"key": "D", "text": "2"}
+    ],
+    "figure": false,
+    "crop": {"page": 1, "x0": 0.02, "x1": 0.99, "y0": 0.600, "y1": 0.643},
+    "answer": "D",
+    "stemQuality": "verified"
+  },
+  "2026-05": {
+    "stem": "如图，△ABC 中，∠A=55°，∠ACB=65°，延长 BC 至 D，过 C 作 CE∥AB，则∠DCE 的度数是(    )",
+    "options": [
+      {"key": "A", "text": "50°"},
+      {"key": "B", "text": "55°"},
+      {"key": "C", "text": "60°"},
+      {"key": "D", "text": "65°"}
+    ],
+    "figure": true,
+    "crop": {"page": 1, "x0": 0.02, "x1": 0.99, "y0": 0.465, "y1": 0.685},
+    "answer": "C",
+    "answerNote": "第 5 题图排在 Q4 上方（版面浮动图），为保证图形入 crop，裁剪框内会带上 Q4 的两行文字",
+    "stemQuality": "verified"
+  },
+  "2026-06": {
+    "stem": "若 (x+4)²-1=(x+m)(x+n)，其中 m>n，则 m-n 的值为",
+    "options": [
+      {"key": "A", "text": "1"},
+      {"key": "B", "text": "2"},
+      {"key": "C", "text": "3"},
+      {"key": "D", "text": "4"}
+    ],
+    "figure": false,
+    "crop": {"page": 1, "x0": 0.02, "x1": 0.99, "y0": 0.691, "y1": 0.742},
+    "answer": "B",
+    "stemQuality": "verified"
+  },
+  "2026-07": {
+    "stem": "《九章算术》中有一道“雀燕集称之衡”问题：“今有五雀、六燕，集称之衡．雀俱重，燕俱轻．一雀一燕交而处，衡适平．并燕、雀重一斤．问燕、雀一枚各重几何？”题意是：现有 5 只雀，6 只燕，将雀和燕分别聚集到一起称重．聚在一起的雀重，聚在一起的燕轻．若将其中 1 只雀和 1 只燕互换位置，则二者轻重相同．已知 5 只雀和 6 只燕总重 1 斤(注：中国古代 1 斤=16 两)．则 1 只雀和 1 只燕分别重多少？若假设每只雀、燕的重量分别为 x，y 两，根据题意，可列出的方程组为(    )",
+    "options": [
+      {"key": "A", "text": "{4x+y=5y+x, 5x+6y=16}"},
+      {"key": "B", "text": "{5x+y=6y+x, 5x+6y=16}"},
+      {"key": "C", "text": "{4x+y=5y+x, x+y=16}"},
+      {"key": "D", "text": "{5x+y=6y+x, x+y=16}"}
+    ],
+    "figure": false,
+    "crop": {"page": 1, "x0": 0.02, "x1": 0.99, "y0": 0.745, "y1": 0.906},
+    "answer": "A",
+    "stemQuality": "verified"
+  },
+  "2026-08": {
+    "stem": "如图，在矩形 ABCD 中，AB=3，BC=2，E 是 AB 边上的动点(点 E 在 A，B 之间运动，不与 A，B 重合)，过 E 作 CE 的垂线交 AD 边于点 F，则 AE+AF 的最大值是(    )",
+    "options": [
+      {"key": "A", "text": "21/8"},
+      {"key": "B", "text": "3"},
+      {"key": "C", "text": "25/8"},
+      {"key": "D", "text": "27/8"}
+    ],
+    "figure": true,
+    "crop": {"page": 2, "x0": 0.02, "x1": 0.99, "y0": 0.080, "y1": 0.306},
+    "answer": "C",
+    "stemQuality": "verified"
+  },
+  "2026-09": {
+    "stem": "若 √(x-3) 有意义，则 x 的取值范围是______.",
+    "options": null,
+    "figure": false,
+    "crop": {"page": 2, "x0": 0.02, "x1": 0.99, "y0": 0.336, "y1": 0.362},
+    "answer": "x≥3",
+    "stemQuality": "verified"
+  },
+  "2026-10": {
+    "stem": "点 P(-2,a) 在一次函数 y=2x+1 的图像上，则 a 的值为______.",
+    "options": null,
+    "figure": false,
+    "crop": {"page": 2, "x0": 0.02, "x1": 0.99, "y0": 0.374, "y1": 0.399},
+    "answer": "-3",
+    "stemQuality": "verified"
+  },
+  "2026-11": {
+    "stem": "一只不透明的袋子中装有 4 个白球、3 个黄球和 n 个红球，这些球除颜色外都相同，搅匀后从中任意摸出一个球，要使摸出红球的可能性最小，n 的值可以是______．(填写一个符合要求的正整数即可)",
+    "options": null,
+    "figure": false,
+    "crop": {"page": 2, "x0": 0.02, "x1": 0.99, "y0": 0.405, "y1": 0.450},
+    "answer": "1",
+    "answerNote": "填空开放题，填 1（或任何小于 4 的正整数，如 2、3 亦可使红球数最少），参考答案给 1",
+    "stemQuality": "verified"
+  },
+  "2026-12": {
+    "stem": "若 2x+y+2=0，则代数式 x+(1/2)y+3 的值为______.",
+    "options": null,
+    "figure": false,
+    "crop": {"page": 2, "x0": 0.02, "x1": 0.99, "y0": 0.452, "y1": 0.484},
+    "answer": "2",
+    "stemQuality": "verified"
+  },
+  "2026-13": {
+    "stem": "如图，Rt△ABC 中，∠ACB=90°，BC=6，分别以点 A，B 为圆心，大于 1/2 AB 的长为半径画弧，两弧相交于点 D，E．过 D，E 两点作直线，分别交 AB，AC 于点 F，G，连接 CF．若 CF=5，则 AG=______.",
+    "options": null,
+    "figure": true,
+    "crop": {"page": 2, "x0": 0.02, "x1": 0.99, "y0": 0.492, "y1": 0.752},
+    "answer": "25/4",
+    "stemQuality": "verified"
+  },
+  "2026-14": {
+    "stem": "苏州园林中的月洞门(如图①)，形如满月，通过“框景”手法将自然月华与人文意境交融，核心寓意是“圆满”、“圆融”与“天人合一”．某月洞门示意图如图②所示，其内廓由弧 ABC，线段 CD，DE，EA 四部分构成，AE，CD 分别垂直于地面 l．经测量，该月洞门的最高点 B 到地面的距离为 21 分米，AE=CD=3 分米，DE=12 分米，则弧 ABC 所在圆的半径为______分米.",
+    "options": null,
+    "figure": true,
+    "crop": {"page": 2, "x0": 0.02, "x1": 0.99, "y0": 0.570, "y1": 0.868},
+    "answer": "10",
+    "stemQuality": "verified"
+  },
+  "2026-15": {
+    "stem": "如图，关于 x 的二次函数 y=x²-2mx+m²+1 的图像为抛物线 C，直线 y=a 与抛物线 C 交于 A，B 两点，过抛物线 C 的顶点作 x 轴的平行线 l，过 A，B 分别作 l 的垂线，垂足为 M，N．若四边形 ABNM 为正方形，则 a=______.",
+    "options": null,
+    "figure": true,
+    "crop": {"page": 3, "x0": 0.02, "x1": 0.99, "y0": 0.085, "y1": 0.360},
+    "answer": "5",
+    "stemQuality": "verified"
+  },
+  "2026-16": {
+    "stem": "如图，在等边△ABC 中，D，E 分别是 AB，AC 边上的点，AB=2．将△ADE 沿 DE 翻折得到△A′DE，若点 A′恰好落在边 BC 上，则线段 AD 长度的最小值为______.",
+    "options": null,
+    "figure": true,
+    "crop": {"page": 3, "x0": 0.02, "x1": 0.99, "y0": 0.165, "y1": 0.410},
+    "answer": "4√3-6",
+    "stemQuality": "verified"
+  },
+  "2026-17": {
+    "stem": "（5分）计算：(π-1)⁰+√9+|-5|",
+    "options": null,
+    "figure": false,
+    "crop": {"page": 3, "x0": 0.02, "x1": 0.99, "y0": 0.436, "y1": 0.463},
+    "answer": "见原卷",
+    "stemQuality": "verified"
+  },
+  "2026-18": {
+    "stem": "（5分）解不等式组：{2x-1>3x-5, (x+1)/2-x/3>1/6}",
+    "options": null,
+    "figure": false,
+    "crop": {"page": 3, "x0": 0.02, "x1": 0.99, "y0": 0.580, "y1": 0.640},
+    "answer": "见原卷",
+    "stemQuality": "verified"
+  },
+  "2026-19": {
+    "stem": "（6分）先化简，再求值：(x²-2x+1)/(x²-1)÷(1/x-1/(x+1))，其中 x=3．",
+    "options": null,
+    "figure": false,
+    "crop": {"page": 3, "x0": 0.02, "x1": 0.99, "y0": 0.730, "y1": 0.775},
+    "answer": "见原卷",
+    "stemQuality": "verified"
+  }
+}

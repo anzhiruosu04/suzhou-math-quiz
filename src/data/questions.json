@@ -1,0 +1,5124 @@
+{
+ "meta": {
+  "total": 135,
+  "years": [
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "builtAt": ""
+ },
+ "topics": [
+  {
+   "id": "T01",
+   "name": "实数与科学记数法",
+   "count": 17,
+   "blurb": "实数比较、绝对值、科学记数法、根式意义、平方差公式"
+  },
+  {
+   "id": "T02",
+   "name": "整式与分式运算",
+   "count": 18,
+   "blurb": "幂的运算、乘法公式、因式分解、分式化简求值"
+  },
+  {
+   "id": "T03",
+   "name": "方程与不等式",
+   "count": 10,
+   "blurb": "一元一次/二次方程、方程组、分式方程、不等式组、韦达定理"
+  },
+  {
+   "id": "T04",
+   "name": "一次函数与坐标系",
+   "count": 8,
+   "blurb": "一次函数图象性质、点坐标、行程与分段函数"
+  },
+  {
+   "id": "T05",
+   "name": "反比例函数",
+   "count": 5,
+   "blurb": "反比例函数图象、k 的几何意义、面积与最值"
+  },
+  {
+   "id": "T06",
+   "name": "二次函数",
+   "count": 6,
+   "blurb": "抛物线顶点、对称轴、交点式、参数与面积"
+  },
+  {
+   "id": "T07",
+   "name": "三角形与全等相似",
+   "count": 11,
+   "blurb": "平行线角度、等腰/等边、全等与相似判定、勾股定理"
+  },
+  {
+   "id": "T08",
+   "name": "四边形与多边形",
+   "count": 1,
+   "blurb": "平行四边形、矩形、菱形判定与性质、面积"
+  },
+  {
+   "id": "T09",
+   "name": "圆",
+   "count": 12,
+   "blurb": "圆周角、切线判定、弧长、扇形、内接四边形、圆锥侧面"
+  },
+  {
+   "id": "T10",
+   "name": "图形变换与折叠旋转",
+   "count": 10,
+   "blurb": "轴对称与中心对称、旋转、翻折、光线反射"
+  },
+  {
+   "id": "T11",
+   "name": "视图投影与展开图",
+   "count": 3,
+   "blurb": "三视图、正方体展开图、旋转体"
+  },
+  {
+   "id": "T12",
+   "name": "统计与数据分析",
+   "count": 10,
+   "blurb": "平均数、中位数、众数、方差、条形/扇形统计图、抽样估计"
+  },
+  {
+   "id": "T13",
+   "name": "概率",
+   "count": 10,
+   "blurb": "等可能事件、几何概率、树状图与列表"
+  },
+  {
+   "id": "T15",
+   "name": "实际应用与建模",
+   "count": 5,
+   "blurb": "测量、工程、行程、生活情境建模"
+  },
+  {
+   "id": "T16",
+   "name": "规律探究与新定义",
+   "count": 1,
+   "blurb": "阅读理解型新定义、吸收函数、倍长三角形"
+  },
+  {
+   "id": "T17",
+   "name": "尺规作图与操作探究",
+   "count": 3,
+   "blurb": "垂直平分线作图、复杂作图、综合实践"
+  },
+  {
+   "id": "T18",
+   "name": "动点与最值",
+   "count": 5,
+   "blurb": "动点轨迹、线段最值、面积最值"
+  }
+ ],
+ "questions": [
+  {
+   "id": "2022-01",
+   "year": 2022,
+   "no": 1,
+   "type": "choice",
+   "score": 3,
+   "topic": "T01",
+   "topicName": "实数与科学记数法",
+   "stem": "下列实数中，比 3 大的数是( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "5"
+    },
+    {
+     "key": "B",
+     "text": "1"
+    },
+    {
+     "key": "C",
+     "text": "0"
+    },
+    {
+     "key": "D",
+     "text": "-2"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "A",
+    "value": "A"
+   },
+   "answerNote": "",
+   "image": null,
+   "crop": null,
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2022-02",
+   "year": 2022,
+   "no": 2,
+   "type": "choice",
+   "score": 3,
+   "topic": "T01",
+   "topicName": "实数与科学记数法",
+   "stem": "2022 年 1 月 17 日，国务院新闻办公室公布：截至 2021 年末全国人口总数为 141260 万，比上年末增加 48 万人，中国人口的增长逐渐缓慢．141260 用科学记数法可表示为( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.14126×10⁶"
+    },
+    {
+     "key": "B",
+     "text": "1.4126×10⁶"
+    },
+    {
+     "key": "C",
+     "text": "1.4126×10⁵"
+    },
+    {
+     "key": "D",
+     "text": "14.126×10⁴"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "C",
+    "value": "C"
+   },
+   "answerNote": "",
+   "image": null,
+   "crop": null,
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2022-03",
+   "year": 2022,
+   "no": 3,
+   "type": "choice",
+   "score": 3,
+   "topic": "T02",
+   "topicName": "整式与分式运算",
+   "stem": "下列运算正确的是( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "√((-7)²)=-7"
+    },
+    {
+     "key": "B",
+     "text": "6÷(2/3)=9"
+    },
+    {
+     "key": "C",
+     "text": "2a+2b=2ab"
+    },
+    {
+     "key": "D",
+     "text": "2a·3b=5ab"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "B",
+    "value": "B"
+   },
+   "answerNote": "",
+   "image": null,
+   "crop": null,
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2022-04",
+   "year": 2022,
+   "no": 4,
+   "type": "choice",
+   "score": 3,
+   "topic": "T12",
+   "topicName": "统计与数据分析",
+   "stem": "为迎接党的二十大胜利召开，某校开展了“学党史，悟初心”系列活动．学校对学生参加各项活动的人数进行了调查，并将数据绘制成如下统计图．若参加“书法”的人数为 80 人，则参加“大合唱”的人数为( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "60 人"
+    },
+    {
+     "key": "B",
+     "text": "100 人"
+    },
+    {
+     "key": "C",
+     "text": "160 人"
+    },
+    {
+     "key": "D",
+     "text": "400 人"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "C",
+    "value": "C"
+   },
+   "answerNote": "",
+   "image": null,
+   "crop": null,
+   "extras": [],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2022-05",
+   "year": 2022,
+   "no": 5,
+   "type": "choice",
+   "score": 3,
+   "topic": "T07",
+   "topicName": "三角形与全等相似",
+   "stem": "如图，直线 AB 与 CD 相交于点 O，∠AOC=75°，∠1=25°，则∠2 的度数是( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "25°"
+    },
+    {
+     "key": "B",
+     "text": "30°"
+    },
+    {
+     "key": "C",
+     "text": "40°"
+    },
+    {
+     "key": "D",
+     "text": "50°"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "D",
+    "value": "D"
+   },
+   "answerNote": "",
+   "image": null,
+   "crop": null,
+   "extras": [],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2022-06",
+   "year": 2022,
+   "no": 6,
+   "type": "choice",
+   "score": 3,
+   "topic": "T13",
+   "topicName": "概率",
+   "stem": "如图，在 5×6 的长方形网格飞镖游戏板中，每块小正方形除颜色外都相同，小正方形的顶点称为格点，扇形 OAB 的圆心及弧的两端均为格点．假设飞镖击中每一块小正方形是等可能的（击中扇形的边界或没有击中游戏板，则重投 1 次），任意投掷飞镖 1 次，飞镖击中扇形 OAB（阴影部分）的概率是( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "π/12"
+    },
+    {
+     "key": "B",
+     "text": "π/24"
+    },
+    {
+     "key": "C",
+     "text": "√10π/60"
+    },
+    {
+     "key": "D",
+     "text": "√5π/60"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "A",
+    "value": "A"
+   },
+   "answerNote": "",
+   "image": null,
+   "crop": null,
+   "extras": [],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2022-07",
+   "year": 2022,
+   "no": 7,
+   "type": "choice",
+   "score": 3,
+   "topic": "T03",
+   "topicName": "方程与不等式",
+   "stem": "《九章算术》是中国传统数学最重要的著作，奠定了中国传统数学的基本框架．它的代数成就主要包括开方术、正负术和方程术，其中方程术是其最高的代数成就．《九章算术》中有这样一个问题：“今有善行者行一百步，不善行者行六十步．今不善行者先行一百步，善行者追之，问几何步及之？”译文：“相同时间内，走路快的人走 100 步，走路慢的人只走 60 步．若走路慢的人先走 100 步，走路快的人要走多少步才能追上？（注：步为长度单位）”设走路快的人要走 x 步才能追上，根据题意可列出的方程是( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "x=100-(60/100)x"
+    },
+    {
+     "key": "B",
+     "text": "x=100+(60/100)x"
+    },
+    {
+     "key": "C",
+     "text": "(100/60)x=100+x"
+    },
+    {
+     "key": "D",
+     "text": "(100/60)x=100-x"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "B",
+    "value": "B"
+   },
+   "answerNote": "",
+   "image": null,
+   "crop": null,
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2022-08",
+   "year": 2022,
+   "no": 8,
+   "type": "choice",
+   "score": 3,
+   "topic": "T10",
+   "topicName": "图形变换与折叠旋转",
+   "stem": "如图，点 A 的坐标为(0,2)，点 B 是 x 轴正半轴上的一点，将线段 AB 绕点 A 按逆时针方向旋转 60° 得到线段 AC．若点 C 的坐标为(m,3)，则 m 的值为( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "4√3/3"
+    },
+    {
+     "key": "B",
+     "text": "2√21/3"
+    },
+    {
+     "key": "C",
+     "text": "5√3/3"
+    },
+    {
+     "key": "D",
+     "text": "4√21/3"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "C",
+    "value": "C"
+   },
+   "answerNote": "",
+   "image": null,
+   "crop": null,
+   "extras": [],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2022-09",
+   "year": 2022,
+   "no": 9,
+   "type": "blank",
+   "score": 3,
+   "topic": "T02",
+   "topicName": "整式与分式运算",
+   "stem": "计算：a³·a=____．",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "a⁴",
+    "value": "a⁴"
+   },
+   "answerNote": "",
+   "image": null,
+   "crop": null,
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2022-10",
+   "year": 2022,
+   "no": 10,
+   "type": "blank",
+   "score": 3,
+   "topic": "T02",
+   "topicName": "整式与分式运算",
+   "stem": "已知 x+y=4，x-y=6，则 x²-y²=____．",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "24",
+    "value": "24"
+   },
+   "answerNote": "",
+   "image": null,
+   "crop": null,
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2022-11",
+   "year": 2022,
+   "no": 11,
+   "type": "blank",
+   "score": 3,
+   "topic": "T02",
+   "topicName": "整式与分式运算",
+   "stem": "化简：x²/(x-2)-2x/(x-2) 的结果是____．",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "x",
+    "value": "x"
+   },
+   "answerNote": "",
+   "image": null,
+   "crop": null,
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2022-12",
+   "year": 2022,
+   "no": 12,
+   "type": "blank",
+   "score": 3,
+   "topic": "T07",
+   "topicName": "三角形与全等相似",
+   "stem": "定义：一个三角形的一边长是另一边长的 2 倍，这样的三角形叫做“倍长三角形”．若等腰△ABC 是“倍长三角形”，底边 BC 的长为 3，则腰 AB 的长为____．",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "6",
+    "value": "6"
+   },
+   "answerNote": "",
+   "image": null,
+   "crop": null,
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2022-13",
+   "year": 2022,
+   "no": 13,
+   "type": "blank",
+   "score": 3,
+   "topic": "T09",
+   "topicName": "圆",
+   "stem": "如图，AB 是⊙O 的直径，弦 CD 交 AB 于点 E，连接 AC，AD．若∠BAC=28°，则∠D=____°．",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "62",
+    "value": "62"
+   },
+   "answerNote": "",
+   "image": null,
+   "crop": null,
+   "extras": [],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2022-14",
+   "year": 2022,
+   "no": 14,
+   "type": "blank",
+   "score": 3,
+   "topic": "T17",
+   "topicName": "尺规作图与操作探究",
+   "stem": "如图，在▱ABCD 中，AB⊥AC，AB=3，AC=4，分别以 A，C 为圆心，大于 1/2 AC 的长为半径画弧，两弧相交于点 M，N，过 M，N 两点作直线，与 BC 交于点 E，与 AD 交于点 F，连接 AE，CF，则四边形 AECF 的周长为____．",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "10",
+    "value": "10"
+   },
+   "answerNote": "",
+   "image": null,
+   "crop": null,
+   "extras": [],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2022-15",
+   "year": 2022,
+   "no": 15,
+   "type": "blank",
+   "score": 3,
+   "topic": "T04",
+   "topicName": "一次函数与坐标系",
+   "stem": "一个装有进水管和出水管的容器，开始时，先打开进水管注水，3 分钟时，再打开出水管排水，8 分钟时，关闭进水管，直至容器中的水全部排完．在整个过程中，容器中的水量 y（升）与时间 x（分钟）之间的函数关系如图所示，则图中 a 的值为____．",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "29/3",
+    "value": "29/3"
+   },
+   "answerNote": "",
+   "image": null,
+   "crop": null,
+   "extras": [],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2022-16",
+   "year": 2022,
+   "no": 16,
+   "type": "blank",
+   "score": 3,
+   "topic": "T18",
+   "topicName": "动点与最值",
+   "stem": "如图，在矩形 ABCD 中，AB/BC=2/3．动点 M 从点 A 出发，沿边 AD 向点 D 匀速运动，动点 N 从点 B 出发，沿边 BC 向点 C 匀速运动，连接 MN．动点 M，N 同时出发，点 M 运动的速度为 v₁，点 N 运动的速度为 v₂，且 v₁<v₂．当点 N 到达点 C 时，M，N 两点同时停止运动．在运动过程中，将四边形 MABN 沿 MN 翻折，得到四边形 MA′B′N．若在某一时刻，点 B 的对应点 B′恰好与 CD 的中点重合，则 v₁/v₂ 的值为____．",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "3/5",
+    "value": "3/5"
+   },
+   "answerNote": "索引该题答案标为「待核对（原卷解析）」；原卷解析版给出 3/5，且按 AB=2a、BC=3a 推导（B′N=5a/3、DE=3a/4、AM=a）可独立验证，故取 3/5。",
+   "image": null,
+   "crop": null,
+   "extras": [],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2022-17",
+   "year": 2022,
+   "no": 17,
+   "type": "solution",
+   "score": 5,
+   "topic": "T01",
+   "topicName": "实数与科学记数法",
+   "stem": "（5分）计算：|-3|+2²-(√3-1)⁰．",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": null,
+   "crop": null,
+   "extras": [],
+   "figure": false,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2022-18",
+   "year": 2022,
+   "no": 18,
+   "type": "solution",
+   "score": 5,
+   "topic": "T03",
+   "topicName": "方程与不等式",
+   "stem": "（5分）解方程：x/(x+1)+3/x=1．",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": null,
+   "crop": null,
+   "extras": [],
+   "figure": false,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2022-19",
+   "year": 2022,
+   "no": 19,
+   "type": "solution",
+   "score": 6,
+   "topic": "T02",
+   "topicName": "整式与分式运算",
+   "stem": "（6分）已知 3x²-2x-3=0，求 (x-1)²+x(x+2/3) 的值．",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": null,
+   "crop": null,
+   "extras": [],
+   "figure": false,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2022-20",
+   "year": 2022,
+   "no": 20,
+   "type": "solution",
+   "score": 6,
+   "topic": "T13",
+   "topicName": "概率",
+   "stem": "（6分）一只不透明的袋子中装有 1 个白球，3 个红球，这些球除颜色外都相同．（1）搅匀后从中任意摸出 1 个球，这个球是白球的概率为____；（2）搅匀后从中任意摸出 1 个球，记录颜色后放回，搅匀，再从中任意摸出 1 个球，求 2 次摸到的球恰好是 1 个白球和 1 个红球的概率．（请用画树状图或列表等方法说明理由）",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": null,
+   "crop": null,
+   "extras": [],
+   "figure": false,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2022-21",
+   "year": 2022,
+   "no": 21,
+   "type": "solution",
+   "score": 6,
+   "topic": "T10",
+   "topicName": "图形变换与折叠旋转",
+   "stem": "（6分）如图，将矩形 ABCD 沿对角线 AC 折叠，点 B 的对应点为 E，AE 与 CD 交于点 F．（1）求证：△DAF≌△ECF；（2）若∠FCE=40°，求∠CAB 的度数．",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": null,
+   "crop": null,
+   "extras": [],
+   "figure": true,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2022-22",
+   "year": 2022,
+   "no": 22,
+   "type": "solution",
+   "score": 8,
+   "topic": "T12",
+   "topicName": "统计与数据分析",
+   "stem": "（8分）某校九年级 640 名学生在“信息素养提升”培训前、后各参加了一次水平相同的测试，并以同一标准折算成“6 分”“7 分”“8 分”“9 分”“10 分”5 个成绩．为了解培训效果，用抽样调查的方式从中抽取了 32 名学生的 2 次测试成绩，并用划记法制成了如下表格：培训前成绩 6 分 12 人、7 分 4 人、8 分 7 人、9 分 5 人、10 分 4 人；培训后成绩 6 分 4 人、7 分 1 人、8 分 3 人、9 分 9 人、10 分 15 人．（1）这 32 名学生 2 次测试成绩中，培训前测试成绩的中位数是 m，培训后测试成绩的中位数是 n，则 m____n（填“>”“<”或“=”）；（2）这 32 名学生经过培训，测试成绩为“6 分”的百分比比培训前减少了多少？（3）估计该校九年级 640 名学生经过培训，测试成绩为“10 分”的学生增加了多少人？",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": null,
+   "crop": null,
+   "extras": [],
+   "figure": false,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2022-23",
+   "year": 2022,
+   "no": 23,
+   "type": "solution",
+   "score": 8,
+   "topic": "T15",
+   "topicName": "实际应用与建模",
+   "stem": "（8分）如图，一次函数 y=kx+2（k≠0）的图像与反比例函数 y=m/x（m≠0，x>0）的图像交于点 A(2,n)，与 y 轴交于点 B，与 x 轴交于点 C(-4,0)．（1）求 k 与 m 的值；（2）P(a,0) 为 x 轴上的一动点，当△APB 的面积为 7/2 时，求 a 的值．",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": null,
+   "crop": null,
+   "extras": [],
+   "figure": true,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2022-24",
+   "year": 2022,
+   "no": 24,
+   "type": "solution",
+   "score": 8,
+   "topic": "T09",
+   "topicName": "圆",
+   "stem": "（8分）如图，AB 是⊙O 的直径，AC 是弦，D 是弧 AB 的中点，CD 与 AB 交于点 E．F 是 AB 延长线上的一点，且 CF=EF．（1）求证：CF 为⊙O 的切线；（2）连接 BD，取 BD 的中点 G，连接 AG．若 CF=4，BF=2，求 AG 的长．",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": null,
+   "crop": null,
+   "extras": [],
+   "figure": true,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2022-25",
+   "year": 2022,
+   "no": 25,
+   "type": "solution",
+   "score": 10,
+   "topic": "T15",
+   "topicName": "实际应用与建模",
+   "stem": "（10分）某水果店经销甲、乙两种水果，两次购进水果的情况如下表所示：第一次购进甲种水果 60 千克、乙种水果 40 千克，总费用 1520 元；第二次购进甲种水果 30 千克、乙种水果 50 千克，总费用 1360 元．（1）求甲、乙两种水果的进价；（2）销售完前两次购进的水果后，该水果店决定回馈顾客，开展促销活动．第三次购进甲、乙两种水果共 200 千克，且投入的资金不超过 3360 元．将其中的 m 千克甲种水果和 3m 千克乙种水果按进价销售，剩余的甲种水果以每千克 17 元、乙种水果以每千克 30 元的价格销售．若第三次购进的 200 千克水果全部售出后，获得的最大利润不低于 800 元，求正整数 m 的最大值．",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": null,
+   "crop": null,
+   "extras": [],
+   "figure": false,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2022-26",
+   "year": 2022,
+   "no": 26,
+   "type": "solution",
+   "score": 10,
+   "topic": "T06",
+   "topicName": "二次函数",
+   "stem": "（10分）如图，在二次函数 y=-x²+2mx+2m+1（m 是常数，且 m>0）的图像与 x 轴交于 A，B 两点（点 A 在点 B 的左侧），与 y 轴交于点 C，顶点为 D．其对称轴与线段 BC 交于点 E，与 x 轴交于点 F．连接 AC，BD．（1）求 A，B，C 三点的坐标（用数字或含 m 的式子表示），并求∠OBC 的度数；（2）若∠ACO=∠CBD，求 m 的值；（3）若在第四象限内二次函数 y=-x²+2mx+2m+1（m 是常数，且 m>0）的图像上，始终存在一点 P，使得∠ACP=75°，请结合函数的图像，直接写出 m 的取值范围．",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": null,
+   "crop": null,
+   "extras": [],
+   "figure": true,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2022-27",
+   "year": 2022,
+   "no": 27,
+   "type": "solution",
+   "score": 10,
+   "topic": "T07",
+   "topicName": "三角形与全等相似",
+   "stem": "（10分）（1）如图 1，在△ABC 中，∠ACB=2∠B，CD 平分∠ACB，交 AB 于点 D，DE∥AC，交 BC 于点 E．①若 DE=1，BD=3/2，求 BC 的长；②试探究 AB/AD-BE/DE 是否为定值．如果是，请求出这个定值；如果不是，请说明理由．（2）如图 2，∠CBG 和∠BCF 是△ABC 的 2 个外角，∠BCF=2∠CBG，CD 平分∠BCF，交 AB 的延长线于点 D，DE∥AC，交 CB 的延长线于点 E．记△ACD 的面积为 S₁，△CDE 的面积为 S₂，△BDE 的面积为 S₃．若 S₁·S₃=(9/16)S₂²，求 cos∠CBD 的值．",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": null,
+   "crop": null,
+   "extras": [],
+   "figure": true,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2023-01",
+   "year": 2023,
+   "no": 1,
+   "type": "choice",
+   "score": 3,
+   "topic": "T01",
+   "topicName": "实数与科学记数法",
+   "stem": "有理数 2/3 的相反数是",
+   "options": [
+    {
+     "key": "A",
+     "text": "-2/3"
+    },
+    {
+     "key": "B",
+     "text": "3/2"
+    },
+    {
+     "key": "C",
+     "text": "-3/2"
+    },
+    {
+     "key": "D",
+     "text": "±2/3"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "A",
+    "value": "A"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2023-p01.webp",
+    "page": 1,
+    "year": 2023
+   },
+   "crop": {
+    "page": 1,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.374,
+    "y1": 0.466
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2023-02",
+   "year": 2023,
+   "no": 2,
+   "type": "choice",
+   "score": 3,
+   "topic": "T10",
+   "topicName": "图形变换与折叠旋转",
+   "stem": "古典园林中的花窗通常利用对称构图，体现对称美.下面四个花窗图案，既是轴对称图形又是中心对称图形的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "（图形见原图）"
+    },
+    {
+     "key": "B",
+     "text": "（图形见原图）"
+    },
+    {
+     "key": "C",
+     "text": "（图形见原图）"
+    },
+    {
+     "key": "D",
+     "text": "（图形见原图）"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "C",
+    "value": "C"
+   },
+   "answerNote": "四个选项均为花窗图案，选项内容只在图中：A 只轴对称（非中心对称），B 无对称性，C 的菱形网格图案既是轴对称又是中心对称，D 为五瓣花只轴对称",
+   "image": {
+    "src": "pages/2023-p01.webp",
+    "page": 1,
+    "year": 2023
+   },
+   "crop": {
+    "page": 1,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.467,
+    "y1": 0.63
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2023-03",
+   "year": 2023,
+   "no": 3,
+   "type": "choice",
+   "score": 3,
+   "topic": "T07",
+   "topicName": "三角形与全等相似",
+   "stem": "如图，在正方形网格内，线段 PQ 的两个端点都在格点上，网格内另有 A，B，C，D 四个格点，下面四个结论中，正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "连接 AB，则 AB∥PQ"
+    },
+    {
+     "key": "B",
+     "text": "连接 BC，则 BC∥PQ"
+    },
+    {
+     "key": "C",
+     "text": "连接 BD，则 BD⊥PQ"
+    },
+    {
+     "key": "D",
+     "text": "连接 AD，则 AD⊥PQ"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "B",
+    "value": "B"
+   },
+   "answerNote": "按网格取格点坐标（1 格为 1）：P(4,0)、Q(0,2)、A(4,3)、B(3,4)、C(1,5)、D(5,6)（行自上而下），PQ 方向为(2,-1)；BC 同向，故 BC∥PQ；BD 方向(1,1)、AD 方向(1,3)均不与 PQ 垂直",
+   "image": {
+    "src": "pages/2023-p01.webp",
+    "page": 1,
+    "year": 2023
+   },
+   "crop": {
+    "page": 1,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.632,
+    "y1": 0.812
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2023-04",
+   "year": 2023,
+   "no": 4,
+   "type": "choice",
+   "score": 3,
+   "topic": "T11",
+   "topicName": "视图投影与展开图",
+   "stem": "今天是父亲节，小东同学准备送给父亲一个小礼物.已知礼物外包装的主视图如图所示，则该礼物的外包装不可能是",
+   "options": [
+    {
+     "key": "A",
+     "text": "长方体"
+    },
+    {
+     "key": "B",
+     "text": "正方体"
+    },
+    {
+     "key": "C",
+     "text": "圆柱"
+    },
+    {
+     "key": "D",
+     "text": "三棱锥"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "D",
+    "value": "D"
+   },
+   "answerNote": "主视图为正方形（图右）；长方体、正方体、正放的圆柱主视图都可能是正方形，三棱锥的主视图不可能是正方形",
+   "image": {
+    "src": "pages/2023-p01.webp",
+    "page": 1,
+    "year": 2023
+   },
+   "crop": {
+    "page": 1,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.814,
+    "y1": 0.945
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2023-05",
+   "year": 2023,
+   "no": 5,
+   "type": "choice",
+   "score": 3,
+   "topic": "T02",
+   "topicName": "整式与分式运算",
+   "stem": "下列运算正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "a³-a²=a"
+    },
+    {
+     "key": "B",
+     "text": "a³·a²=a⁵"
+    },
+    {
+     "key": "C",
+     "text": "a³÷a²=1"
+    },
+    {
+     "key": "D",
+     "text": "(a³)²=a⁵"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "B",
+    "value": "B"
+   },
+   "answerNote": "A 选项中间的运算符在扫描件上是一短横（读作减号），右侧只有一个 a，不存在上标；B 正确（同底数幂相乘指数相加 a⁵），C 应为 a，D 应为 a⁶",
+   "image": {
+    "src": "pages/2023-p02.webp",
+    "page": 2,
+    "year": 2023
+   },
+   "crop": {
+    "page": 2,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.001,
+    "y1": 0.067
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2023-06",
+   "year": 2023,
+   "no": 6,
+   "type": "choice",
+   "score": 3,
+   "topic": "T13",
+   "topicName": "概率",
+   "stem": "如图，转盘中四个扇形的面积都相等，任意转动这个转盘 1 次，当转盘停止转动时，指针落在灰色区域的概率是",
+   "options": [
+    {
+     "key": "A",
+     "text": "1/4"
+    },
+    {
+     "key": "B",
+     "text": "1/3"
+    },
+    {
+     "key": "C",
+     "text": "1/2"
+    },
+    {
+     "key": "D",
+     "text": "3/4"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "C",
+    "value": "C"
+   },
+   "answerNote": "转盘被分成 4 个面积相等的扇形，灰色 2 个（左右各一），故概率为 2/4=1/2",
+   "image": {
+    "src": "pages/2023-p02.webp",
+    "page": 2,
+    "year": 2023
+   },
+   "crop": {
+    "page": 2,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.068,
+    "y1": 0.23
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2023-07",
+   "year": 2023,
+   "no": 7,
+   "type": "choice",
+   "score": 3,
+   "topic": "T04",
+   "topicName": "一次函数与坐标系",
+   "stem": "如图，在平面直角坐标系中，点 A 的坐标为(9，0)，点 C 的坐标为(0，3)，以 OA，OC 为边作矩形 OABC.动点 E，F 分别从点 O，B 同时出发，以每秒 1 个单位长度的速度沿 OA，BC 向终点 A，C 移动.当移动时间为 4 秒时，AC·EF 的值为",
+   "options": [
+    {
+     "key": "A",
+     "text": "√10"
+    },
+    {
+     "key": "B",
+     "text": "9√10"
+    },
+    {
+     "key": "C",
+     "text": "15"
+    },
+    {
+     "key": "D",
+     "text": "30"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "D",
+    "value": "D"
+   },
+   "answerNote": "O(0,0)、A(9,0)、B(9,3)、C(0,3)；4 秒时 E(4,0)、F(5,3)，AC=3√10，EF=√10，AC·EF=30。第 7、8 两题的图左右并排在同一行，crop 为保证“（第 7 题）”图注完整会带入右侧第 8 题图（两图同高，无法按 y 分开）",
+   "image": {
+    "src": "pages/2023-p02.webp",
+    "page": 2,
+    "year": 2023
+   },
+   "crop": {
+    "page": 2,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.236,
+    "y1": 0.545
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2023-08",
+   "year": 2023,
+   "no": 8,
+   "type": "choice",
+   "score": 3,
+   "topic": "T09",
+   "topicName": "圆",
+   "stem": "如图，AB 是半圆 O 的直径，点 C，D 在半圆上，⌒CD=⌒DB，连接 OC，CA，OD，过点 B 作 EB⊥AB，交 OD 的延长线于点 E.设△OAC 的面积为 S₁，△OBE 的面积为 S₂，若 S₁/S₂=2/3，则 tan∠ACO 的值为",
+   "options": [
+    {
+     "key": "A",
+     "text": "√2"
+    },
+    {
+     "key": "B",
+     "text": "2√2/3"
+    },
+    {
+     "key": "C",
+     "text": "7/5"
+    },
+    {
+     "key": "D",
+     "text": "3/2"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "A",
+    "value": "A"
+   },
+   "answerNote": "第 8 题图排在第 7、8 题题干之间（版面浮动图），与第 7 题图左右并排，crop 向上延伸至 0.386 以框入本图及“（第 8 题）”图注，故同时带入第 7 题图与图注；设∠DOB=φ，则 S₁/S₂=2cos²φ=2/3，∠ACO=φ，tan∠ACO=√2",
+   "image": {
+    "src": "pages/2023-p02.webp",
+    "page": 2,
+    "year": 2023
+   },
+   "crop": {
+    "page": 2,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.37,
+    "y1": 0.735
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2023-09",
+   "year": 2023,
+   "no": 9,
+   "type": "blank",
+   "score": 3,
+   "topic": "T01",
+   "topicName": "实数与科学记数法",
+   "stem": "若 √(x+1) 有意义，则 x 的取值范围是 ____.",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "x≥-1",
+    "value": "x≥-1"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2023-p02.webp",
+    "page": 2,
+    "year": 2023
+   },
+   "crop": {
+    "page": 2,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.776,
+    "y1": 0.809
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2023-10",
+   "year": 2023,
+   "no": 10,
+   "type": "blank",
+   "score": 3,
+   "topic": "T02",
+   "topicName": "整式与分式运算",
+   "stem": "因式分解：a²+ab=____.",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "a(a+b)",
+    "value": "a(a+b)"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2023-p02.webp",
+    "page": 2,
+    "year": 2023
+   },
+   "crop": {
+    "page": 2,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.811,
+    "y1": 0.845
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2023-11",
+   "year": 2023,
+   "no": 11,
+   "type": "blank",
+   "score": 3,
+   "topic": "T03",
+   "topicName": "方程与不等式",
+   "stem": "分式方程 (x+1)/x=2/3 的解为 x=____.",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "-3",
+    "value": "-3"
+   },
+   "answerNote": "去分母得 3(x+1)=2x，解得 x=-3，代回分母 x≠0 成立",
+   "image": {
+    "src": "pages/2023-p02.webp",
+    "page": 2,
+    "year": 2023
+   },
+   "crop": {
+    "page": 2,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.847,
+    "y1": 0.889
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2023-12",
+   "year": 2023,
+   "no": 12,
+   "type": "blank",
+   "score": 3,
+   "topic": "T01",
+   "topicName": "实数与科学记数法",
+   "stem": "在比例尺为 1:8 000 000 的地图上，量得 A，B 两地在地图上的距离为 3.5 厘米，即实际距离为 28 000 000 厘米.数据 28 000 000 用科学记数法可表示为 ____.",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "2.8×10⁷",
+    "value": "2.8×10⁷"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2023-p02.webp",
+    "page": 2,
+    "year": 2023
+   },
+   "crop": {
+    "page": 2,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.897,
+    "y1": 0.953
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2023-13",
+   "year": 2023,
+   "no": 13,
+   "type": "blank",
+   "score": 3,
+   "topic": "T12",
+   "topicName": "统计与数据分析",
+   "stem": "小惠同学根据某市统计局发布的 2023 年第一季度高新技术产业产值数据，绘制了如图所示的扇形统计图，则“新材料”所对应扇形的圆心角度数是 ____°.",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "72",
+    "value": "72"
+   },
+   "answerNote": "扇形统计图：其他 18%、电子及通信产业 34%、新材料 20%、智能装备 28%，20%×360°=72°",
+   "image": {
+    "src": "pages/2023-p03.webp",
+    "page": 3,
+    "year": 2023
+   },
+   "crop": {
+    "page": 3,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.001,
+    "y1": 0.223
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2023-14",
+   "year": 2023,
+   "no": 14,
+   "type": "blank",
+   "score": 3,
+   "topic": "T04",
+   "topicName": "一次函数与坐标系",
+   "stem": "已知一次函数 y=kx+b 的图象经过点(1，3)和(-1，2)，则 k²-b²=____.",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "-6",
+    "value": "-6"
+   },
+   "answerNote": "k+b=3，-k+b=2 得 b=5/2、k=1/2，k²-b²=1/4-25/4=-6",
+   "image": {
+    "src": "pages/2023-p03.webp",
+    "page": 3,
+    "year": 2023
+   },
+   "crop": {
+    "page": 3,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.226,
+    "y1": 0.258
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2023-15",
+   "year": 2023,
+   "no": 15,
+   "type": "blank",
+   "score": 3,
+   "topic": "T09",
+   "topicName": "圆",
+   "stem": "如图，在▱ABCD 中，AB=√3+1，BC=2，AH⊥CD，垂足为 H，AH=√3.以点 A 为圆心，AH 长为半径画弧.与 AB，AC，AD 分别交于点 E，F，G.若用扇形 AEF 围成一个圆锥的侧面，记这个圆锥底面圆的半径为 r₁；用扇形 AHG 围成另一个圆锥的侧面，记这个圆锥底面圆的半径为 r₂，则 r₁-r₂=____.（结果保留根号）",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "√3/24",
+    "value": "√3/24"
+   },
+   "answerNote": "AB=√3+1 时 D 在 H 右侧 1 处、C 在 H 左侧 √3 处，∠BAC=45°、∠HAD=30°；扇形 AEF 弧长 2π√3/8=2πr₁ 得 r₁=√3/8，扇形 AHG 得 r₂=√3/12，r₁-r₂=√3/24。第 15、16 两题的图左右并排在同一行，crop 会带入右侧第 16 题图",
+   "image": {
+    "src": "pages/2023-p03.webp",
+    "page": 3,
+    "year": 2023
+   },
+   "crop": {
+    "page": 3,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.26,
+    "y1": 0.569
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2023-16",
+   "year": 2023,
+   "no": 16,
+   "type": "blank",
+   "score": 3,
+   "topic": "T07",
+   "topicName": "三角形与全等相似",
+   "stem": "如图，∠BAC=90°，AB=AC=3√2.过点 C 作 CD⊥BC，延长 CB 到 E，使 BE=(1/3)CD，连接 AE，ED.若 ED=2AE，则 BE=____.（结果保留根号）",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "√7+1",
+    "value": "√7+1"
+   },
+   "answerNote": "第 16 题图排在第 15、16 题题干之间（版面浮动图），与第 15 题图左右并排，crop 向上延伸至 0.393 以框入本图及“（第 16 题）”图注，故同时带入第 15 题图与图注；设 BE=x，CD=3x，由 ED=2AE 得 6x²-12x-36=0，x=1+√7",
+   "image": {
+    "src": "pages/2023-p03.webp",
+    "page": 3,
+    "year": 2023
+   },
+   "crop": {
+    "page": 3,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.385,
+    "y1": 0.668
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2023-17",
+   "year": 2023,
+   "no": 17,
+   "type": "solution",
+   "score": 5,
+   "topic": "T01",
+   "topicName": "实数与科学记数法",
+   "stem": "（5分）计算：|-2|-√4+3².",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2023-p03.webp",
+    "page": 3,
+    "year": 2023
+   },
+   "crop": {
+    "page": 3,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.765,
+    "y1": 0.827
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2023-18",
+   "year": 2023,
+   "no": 18,
+   "type": "solution",
+   "score": 5,
+   "topic": "T03",
+   "topicName": "方程与不等式",
+   "stem": "（5分）解不等式组：{2x+1>0, (x+1)/3>x-1}",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2023-p04.webp",
+    "page": 4,
+    "year": 2023
+   },
+   "crop": {
+    "page": 4,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.001,
+    "y1": 0.115
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2023-19",
+   "year": 2023,
+   "no": 19,
+   "type": "solution",
+   "score": 6,
+   "topic": "T02",
+   "topicName": "整式与分式运算",
+   "stem": "（6分）先化简，再求值：(a-1)/(a-2)·(a²-4)/(a²-2a+1)-2/(a-1)，其中 a=1/2.",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "化简得 a/(a-1)，代入 a=1/2 得 -1（供核对，answer 仍按规范写“见原卷”）",
+   "image": {
+    "src": "pages/2023-p04.webp",
+    "page": 4,
+    "year": 2023
+   },
+   "crop": {
+    "page": 4,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.277,
+    "y1": 0.358
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2023-20",
+   "year": 2023,
+   "no": 20,
+   "type": "solution",
+   "score": 6,
+   "topic": "T07",
+   "topicName": "三角形与全等相似",
+   "stem": "（本题满分 6 分）如图，在△ABC 中，AB=AC，AD 为△ABC 的角平分线．以点 A 圆心，AD 长为半径画弧，与 AB，AC 分别交于点 E，F，连接 DE，DF．\n（1）求证：△ADE≌△ADF；\n（2）若∠BAC=80°，求∠BDE 的度数．",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "原卷此处印作“以点 A 圆心”（无“为”字），照原样转写。",
+   "image": {
+    "src": "pages/2023-p04.webp",
+    "page": 4,
+    "year": 2023
+   },
+   "crop": {
+    "page": 4,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.523,
+    "y1": 0.843
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2023-21",
+   "year": 2023,
+   "no": 21,
+   "type": "solution",
+   "score": 6,
+   "topic": "T13",
+   "topicName": "概率",
+   "stem": "（本题满分 6 分）一个不透明的袋子中装有 4 个小球，分别标有编号 1，2，3，4，这些小球除编号外都相同．\n（1）搅匀后从中任意摸出 1 个球，这个球的编号是 2 的概率为 ____ ；\n（2）搅匀后从中任意摸出 1 个球，记录球的编号后放回、搅匀，再从中任意摸出 1 个球．求第 2 次摸到的小球编号比第 1 次摸到的小球编号大 1 的概率是多少？（用画树状图或列表的方法说明）",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "第（1）小题的填空处原卷印为实心三角形“▲”（原卷未改成横线），此处照原样保留。",
+   "image": {
+    "src": "pages/2023-p05.webp",
+    "page": 5,
+    "year": 2023
+   },
+   "crop": {
+    "page": 5,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.004,
+    "y1": 0.191
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2023-22",
+   "year": 2023,
+   "no": 22,
+   "type": "solution",
+   "score": 8,
+   "topic": "T12",
+   "topicName": "统计与数据分析",
+   "stem": "（本题满分 8 分）某初中学校为加强劳动教育，开设了劳动技能培训课程．为了解培训效果，学校对七年级 320 名学生在培训前和培训后各进行一次劳动技能检测，两次检测项目相同，评委依据同一标准进行现场评估，分成“合格”、“良好”、“优秀”3 个等级，依次记为 2 分、6 分、8 分（比如，某同学检测等级为“优秀”，即得 8 分）．学校随机抽取 32 名学生的 2 次检测等级作为样本，绘制成下面的条形统计图：\n（1）这 32 名学生在培训前得分的中位数对应等级应为 ____ ；（填“合格”、“良好”或“优秀”）\n（2）求这 32 名学生培训后比培训前的平均分提高了多少？\n（3）利用样本估计该校七年级学生中，培训后检测等级为“良好”与“优秀”的学生人数之和是多少？\n附（补充，图为条形统计图）：培训前“合格”“良好”“优秀”的人数依次为 25，5，2；培训后依次为 8，16，8．",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "条形统计图上的数据（培训前 25、5、2，培训后 8、16、8）已在 stem 末尾以“附”补写，便于脱离图片作答。",
+   "image": {
+    "src": "pages/2023-p05.webp",
+    "page": 5,
+    "year": 2023
+   },
+   "crop": {
+    "page": 5,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.357,
+    "y1": 0.91
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2023-23",
+   "year": 2023,
+   "no": 23,
+   "type": "solution",
+   "score": 8,
+   "topic": "T15",
+   "topicName": "实际应用与建模",
+   "stem": "（本题满分 8 分）四边形不具有稳定性，工程上可利用这一性质解决问题．如图是某篮球架的侧面示意图，BE，CD，GF 为长度固定的支架，支架在 A，D，G 处与立柱 AH 连接（AH 垂直于 MN，垂足为 H），在 B，C 处与篮板连接（BC 所在直线垂直于 MN），EF 是可以调节长度的伸缩臂（旋转点 F 处的螺栓改变 EF 的长度，使得支架 BE 绕点 A 旋转，从而改变四边形 ABCD 的形状，以此调节篮板的高度）．已知 AD=BC，DH=208 cm，测得∠GAE=60° 时，点 C 离地面的高度为 288 cm．调节伸缩臂 EF，将∠GAE 由 60° 调节为 54°，判断点 C 离地面的高度升高还是降低了？升高（或降低）了多少？（参考数据：sin 54°≈0.8，cos 54°≈0.6）",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "本题图形为篮球架侧面示意图，图注“（第 23 题）”紧邻第 24 题题号行上沿，crop 下边界取在两者之间（0.5584）。",
+   "image": {
+    "src": "pages/2023-p06.webp",
+    "page": 6,
+    "year": 2023
+   },
+   "crop": {
+    "page": 6,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.001,
+    "y1": 0.5584
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2023-24",
+   "year": 2023,
+   "no": 24,
+   "type": "solution",
+   "score": 8,
+   "topic": "T05",
+   "topicName": "反比例函数",
+   "stem": "（本题满分 8 分）如图，一次函数 y=2x 的图象与反比例函数 y=k/x(x>0) 的图象交于点 A(4,n)．将点 A 沿 x 轴正方向平移 m 个单位长度得到点 B，D 为 x 轴正半轴上的点，点 B 的横坐标大于点 D 的横坐标，连接 BD，BD 的中点 C 在反比例函数 y=k/x(x>0) 的图象上．\n（1）求 n，k 的值；\n（2）当 m 为何值时，AB·OD 的值最大？最大值是多少？",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2023-p06.webp",
+    "page": 6,
+    "year": 2023
+   },
+   "crop": {
+    "page": 6,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.556,
+    "y1": 0.95
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2023-25",
+   "year": 2023,
+   "no": 25,
+   "type": "solution",
+   "score": 10,
+   "topic": "T09",
+   "topicName": "圆",
+   "stem": "（本题满分 10 分）如图，△ABC 是⊙O 的内接三角形，AB 是⊙O 的直径，AC=√5，BC=2√5，点 F 在 AB 上，连接 CF 并延长，交⊙O 于点 D，连接 BD，作 BE⊥CD，垂足为 E．\n（1）求证：△DBE∽△ABC；\n（2）若 AF=2，求 ED 的长．",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "“点 F 在 AB 上”一处被页面绿色水印“坚持到底”覆盖，按可见笔画与题设关系（CF 为过 F 的割线）辨读；图注“（第 25 题）”与第 26 题题号行上下叠压（图注末行与下一题题号首行同处一行），crop 下边界取 0.3462，图注下缘约 1 mm 被裁、下一题题号只露出极小上缘。",
+   "image": {
+    "src": "pages/2023-p07.webp",
+    "page": 7,
+    "year": 2023
+   },
+   "crop": {
+    "page": 7,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.001,
+    "y1": 0.3462
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2023-26",
+   "year": 2023,
+   "no": 26,
+   "type": "solution",
+   "score": 10,
+   "topic": "T04",
+   "topicName": "一次函数与坐标系",
+   "stem": "（本题满分 10 分）某动力科学研究院实验基地内装有一段笔直的轨道 AB，长度为 1 m 的金属滑块在上面做往返滑动．如图，滑块首先沿 AB 方向从左向右匀速滑动，滑动速度为 9 m/s，滑动开始前滑块左端与点 A 重合，当滑块右端到达点 B 时，滑块停顿 2 s，然后再以小于 9 m/s 的速度匀速返回，直到滑块的左端与点 A 重合，滑动停止．设时间为 t(s) 时，滑块左端离点 A 的距离为 l₁(m)，右端离点 B 的距离为 l₂(m)，记 d=l₁-l₂，d 与 t 具有函数关系．已知滑块在从左向右滑动过程中，当 t=4.5 s 和 5.5 s 时，与之对应的 d 的两个值互为相反数；滑块从点 A 出发到最后返回点 A，整个过程总用时 27 s（含停顿时间）．请你根据所给条件解决下列问题：\n（1）滑块从点 A 到点 B 的滑动过程中，d 的值 ____ ；（填“由负到正”或“由正到负”）\n（2）滑块从点 B 到点 A 的滑动过程中，求 d 与 t 的函数表达式；\n（3）在整个往返过程中，若 d=18，求 t 的值．",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "原卷首句为“长度为 1 m 的金属滑块在上面做往返滑动”，即滑块长 1 m（轨道 AB 长未直接给出）。crop 上边界 0.3462 为与第 25 题图注的分割线（上一题图注下缘可能露出极少量笔画）。",
+   "image": {
+    "src": "pages/2023-p07.webp",
+    "page": 7,
+    "year": 2023
+   },
+   "crop": {
+    "page": 7,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.3462,
+    "y1": 0.8165
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2023-27",
+   "year": 2023,
+   "no": 27,
+   "type": "solution",
+   "score": 10,
+   "topic": "T06",
+   "topicName": "二次函数",
+   "stem": "（本题满分 10 分）如图，二次函数 y=x²-6x+8 的图象与 x 轴分别交于点 A，B（点 A 在点 B 的左侧），直线 l 是对称轴．点 P 在函数图象上，其横坐标大于 4，连接 PA，PB，过点 P 作 PM⊥l，垂足为 M，以点 M 为圆心，作半径为 r 的圆，PT 与⊙M 相切，切点为 T．\n（1）求点 A，B 的坐标；\n（2）若以⊙M 的切线长 PT 为边长的正方形的面积与△PAB 的面积相等，且⊙M 不经过点 (3,2)，求 PM 长的取值范围．",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2023-p08.webp",
+    "page": 8,
+    "year": 2023
+   },
+   "crop": {
+    "page": 8,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.001,
+    "y1": 0.493
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2024-01",
+   "year": 2024,
+   "no": 1,
+   "type": "choice",
+   "score": 3,
+   "topic": "T01",
+   "topicName": "实数与科学记数法",
+   "stem": "用数轴上的点表示下列各数，其中与原点距离最近的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "-3"
+    },
+    {
+     "key": "B",
+     "text": "1"
+    },
+    {
+     "key": "C",
+     "text": "2"
+    },
+    {
+     "key": "D",
+     "text": "3"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "B",
+    "value": "B"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2024-p01.webp",
+    "page": 1,
+    "year": 2024
+   },
+   "crop": {
+    "page": 1,
+    "x0": 0.085,
+    "x1": 0.78,
+    "y0": 0.39,
+    "y1": 0.44
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2024-02",
+   "year": 2024,
+   "no": 2,
+   "type": "choice",
+   "score": 3,
+   "topic": "T10",
+   "topicName": "图形变换与折叠旋转",
+   "stem": "下列图案中，是轴对称图形的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "（图案 A）"
+    },
+    {
+     "key": "B",
+     "text": "（图案 B）"
+    },
+    {
+     "key": "C",
+     "text": "（图案 C）"
+    },
+    {
+     "key": "D",
+     "text": "（图案 D）"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "A",
+    "value": "A"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2024-p01.webp",
+    "page": 1,
+    "year": 2024
+   },
+   "crop": {
+    "page": 1,
+    "x0": 0.085,
+    "x1": 0.865,
+    "y0": 0.44,
+    "y1": 0.565
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2024-03",
+   "year": 2024,
+   "no": 3,
+   "type": "choice",
+   "score": 3,
+   "topic": "T01",
+   "topicName": "实数与科学记数法",
+   "stem": "苏州市统计局公布，2023 年苏州市全年实现地区生产总值约为 2.47 万亿元，被誉为“最强地级市”．数据“2 470 000 000 000”用科学记数法可表示为",
+   "options": [
+    {
+     "key": "A",
+     "text": "2.47×10¹⁰"
+    },
+    {
+     "key": "B",
+     "text": "247×10¹⁰"
+    },
+    {
+     "key": "C",
+     "text": "2.47×10¹²"
+    },
+    {
+     "key": "D",
+     "text": "247×10¹²"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "C",
+    "value": "C"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2024-p01.webp",
+    "page": 1,
+    "year": 2024
+   },
+   "crop": {
+    "page": 1,
+    "x0": 0.085,
+    "x1": 0.925,
+    "y0": 0.57,
+    "y1": 0.65
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2024-04",
+   "year": 2024,
+   "no": 4,
+   "type": "choice",
+   "score": 3,
+   "topic": "T03",
+   "topicName": "方程与不等式",
+   "stem": "若 a>b-1，则下列结论一定正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "a+1<b"
+    },
+    {
+     "key": "B",
+     "text": "a-1<b"
+    },
+    {
+     "key": "C",
+     "text": "a>b"
+    },
+    {
+     "key": "D",
+     "text": "a+1>b"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "D",
+    "value": "D"
+   },
+   "answerNote": "选项 A 的不等号在原卷扫描中几乎不可见，据答案与题干推定为 a+1<b",
+   "image": {
+    "src": "pages/2024-p01.webp",
+    "page": 1,
+    "year": 2024
+   },
+   "crop": {
+    "page": 1,
+    "x0": 0.085,
+    "x1": 0.845,
+    "y0": 0.65,
+    "y1": 0.7
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2024-05",
+   "year": 2024,
+   "no": 5,
+   "type": "choice",
+   "score": 3,
+   "topic": "T07",
+   "topicName": "三角形与全等相似",
+   "stem": "如图，AB∥CD，若∠1=65°，∠2=120°，则∠3的度数为",
+   "options": [
+    {
+     "key": "A",
+     "text": "45°"
+    },
+    {
+     "key": "B",
+     "text": "55°"
+    },
+    {
+     "key": "C",
+     "text": "60°"
+    },
+    {
+     "key": "D",
+     "text": "65°"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "B",
+    "value": "B"
+   },
+   "answerNote": "本题图形在页面底部，crop 右侧同时带入第 6 题图",
+   "image": {
+    "src": "pages/2024-p01.webp",
+    "page": 1,
+    "year": 2024
+   },
+   "crop": {
+    "page": 1,
+    "x0": 0.085,
+    "x1": 0.925,
+    "y0": 0.705,
+    "y1": 0.905
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2024-06",
+   "year": 2024,
+   "no": 6,
+   "type": "choice",
+   "score": 3,
+   "topic": "T12",
+   "topicName": "统计与数据分析",
+   "stem": "某公司拟推出由 7 个盲盒组成的套装产品，现有 10 个盲盒可供选择，统计这 10 个盲盒的质量如图所示．序号为 1 到 5 号的盲盒已选定，这 5 个盲盒质量的中位数恰好为 100，6 号盲盒从甲、乙、丙中选择 1 个，7 号盲盒从丁、戊中选择 1 个，使选定 7 个盲盒质量的中位数仍为 100，可以选择",
+   "options": [
+    {
+     "key": "A",
+     "text": "甲、丁"
+    },
+    {
+     "key": "B",
+     "text": "乙、戊"
+    },
+    {
+     "key": "C",
+     "text": "丙、丁"
+    },
+    {
+     "key": "D",
+     "text": "丙、戊"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "C",
+    "value": "C"
+   },
+   "answerNote": "第 6 题图排在第 1 页页脚（附件/2024-p01.png 下部 x0.46-0.90 y0.755-0.905），本 crop 只含第 2 页题干与选项",
+   "image": {
+    "src": "pages/2024-p02.webp",
+    "page": 2,
+    "year": 2024
+   },
+   "crop": {
+    "page": 2,
+    "x0": 0.085,
+    "x1": 0.925,
+    "y0": 0.06,
+    "y1": 0.195
+   },
+   "extras": [
+    {
+     "src": "crops/2024-06-2.webp",
+     "note": "第 6 题盲盒质量散点图印在第 1 页页脚"
+    }
+   ],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2024-07",
+   "year": 2024,
+   "no": 7,
+   "type": "choice",
+   "score": 3,
+   "topic": "T05",
+   "topicName": "反比例函数",
+   "stem": "如图，点 A 为反比例函数 y=-1/x (x<0) 图象上的一点，连接 AO，过点 O 作 OA 的垂线，与反比例函数 y=4/x (x>0) 的图象交于点 B，则 AO/BO 的值为",
+   "options": [
+    {
+     "key": "A",
+     "text": "1/2"
+    },
+    {
+     "key": "B",
+     "text": "1/4"
+    },
+    {
+     "key": "C",
+     "text": "√3/3"
+    },
+    {
+     "key": "D",
+     "text": "1/3"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "A",
+    "value": "A"
+   },
+   "answerNote": "图形与第 8 题图并排，crop 右侧同时带入第 8 题图",
+   "image": {
+    "src": "pages/2024-p02.webp",
+    "page": 2,
+    "year": 2024
+   },
+   "crop": {
+    "page": 2,
+    "x0": 0.085,
+    "x1": 0.925,
+    "y0": 0.195,
+    "y1": 0.48
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2024-08",
+   "year": 2024,
+   "no": 8,
+   "type": "choice",
+   "score": 3,
+   "topic": "T18",
+   "topicName": "动点与最值",
+   "stem": "如图，矩形 ABCD 中，AB=√3，BC=1，动点 E，F 分别从点 A，C 同时出发，以每秒 1 个单位长度的速度沿 AB，CD 向终点 B，D 运动，过点 E，F 作直线 l，过点 A 作直线 l 的垂线，垂足为 G，则 AG 的最大值为",
+   "options": [
+    {
+     "key": "A",
+     "text": "√3"
+    },
+    {
+     "key": "B",
+     "text": "√3/2"
+    },
+    {
+     "key": "C",
+     "text": "2"
+    },
+    {
+     "key": "D",
+     "text": "1"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "D",
+    "value": "D"
+   },
+   "answerNote": "本题图形在题干上方，crop 左侧同时带入第 7 题图",
+   "image": {
+    "src": "pages/2024-p02.webp",
+    "page": 2,
+    "year": 2024
+   },
+   "crop": {
+    "page": 2,
+    "x0": 0.085,
+    "x1": 0.925,
+    "y0": 0.32,
+    "y1": 0.6
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2024-09",
+   "year": 2024,
+   "no": 9,
+   "type": "blank",
+   "score": 3,
+   "topic": "T02",
+   "topicName": "整式与分式运算",
+   "stem": "计算：x³·x²= ____．",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "x⁵",
+    "value": "x⁵"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2024-p02.webp",
+    "page": 2,
+    "year": 2024
+   },
+   "crop": {
+    "page": 2,
+    "x0": 0.085,
+    "x1": 0.925,
+    "y0": 0.635,
+    "y1": 0.655
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2024-10",
+   "year": 2024,
+   "no": 10,
+   "type": "blank",
+   "score": 3,
+   "topic": "T02",
+   "topicName": "整式与分式运算",
+   "stem": "若 a=b+2，则 (b-a)²= ____．",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "4",
+    "value": "4"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2024-p02.webp",
+    "page": 2,
+    "year": 2024
+   },
+   "crop": {
+    "page": 2,
+    "x0": 0.085,
+    "x1": 0.925,
+    "y0": 0.655,
+    "y1": 0.68
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2024-11",
+   "year": 2024,
+   "no": 11,
+   "type": "blank",
+   "score": 3,
+   "topic": "T13",
+   "topicName": "概率",
+   "stem": "如图，正八边形转盘被分成八个面积相等的三角形，任意转动这个转盘一次，当转盘停止转动时，指针落在阴影部分的概率是 ____．",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "3/8",
+    "value": "3/8"
+   },
+   "answerNote": "图中 8 个扇形有 3 个阴影；与答案页 11. 3/8 一致",
+   "image": {
+    "src": "pages/2024-p02.webp",
+    "page": 2,
+    "year": 2024
+   },
+   "crop": {
+    "page": 2,
+    "x0": 0.085,
+    "x1": 0.925,
+    "y0": 0.68,
+    "y1": 0.88
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2024-12",
+   "year": 2024,
+   "no": 12,
+   "type": "blank",
+   "score": 3,
+   "topic": "T09",
+   "topicName": "圆",
+   "stem": "如图，△ABC 是 ⊙O 的内接三角形，若 ∠OBC=28°，则 ∠A= ____°．",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "62°",
+    "value": "62°"
+   },
+   "answerNote": "本题图形在题干上方，crop 左侧同时带入第 11 题图",
+   "image": {
+    "src": "pages/2024-p02.webp",
+    "page": 2,
+    "year": 2024
+   },
+   "crop": {
+    "page": 2,
+    "x0": 0.085,
+    "x1": 0.925,
+    "y0": 0.74,
+    "y1": 0.9
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2024-13",
+   "year": 2024,
+   "no": 13,
+   "type": "blank",
+   "score": 3,
+   "topic": "T10",
+   "topicName": "图形变换与折叠旋转",
+   "stem": "直线 l₁：y=x-1 与 x 轴交于点 A，将直线 l₁ 绕点 A 逆时针旋转 15°，得到直线 l₂，则直线 l₂ 对应的函数表达式是 ____．",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "y=√3x-√3",
+    "value": "y=√3x-√3"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2024-p03.webp",
+    "page": 3,
+    "year": 2024
+   },
+   "crop": {
+    "page": 3,
+    "x0": 0.085,
+    "x1": 0.925,
+    "y0": 0.045,
+    "y1": 0.115
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2024-14",
+   "year": 2024,
+   "no": 14,
+   "type": "blank",
+   "score": 3,
+   "topic": "T09",
+   "topicName": "圆",
+   "stem": "铁艺花窗是园林设计中常见的装饰元素．如图是一个花瓣造型的花窗示意图，由六条等弧连接而成，六条弧所对应的弦构成一个正六边形，中心为点 O，弧 AB 所在圆的圆心 C 恰好是 △ABO 的内心，若 AB=2√3，则花窗的周长（图中实线部分的长度）= ____．（结果保留 π）",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "8π",
+    "value": "8π"
+   },
+   "answerNote": "弧半径 = CA = 2，圆心角 120°；crop 中同时带入第 15 题题干与第 16 题图（版面交错，无法拆分）",
+   "image": {
+    "src": "pages/2024-p03.webp",
+    "page": 3,
+    "year": 2024
+   },
+   "crop": {
+    "page": 3,
+    "x0": 0.085,
+    "x1": 0.905,
+    "y0": 0.115,
+    "y1": 0.45
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2024-15",
+   "year": 2024,
+   "no": 15,
+   "type": "blank",
+   "score": 3,
+   "topic": "T06",
+   "topicName": "二次函数",
+   "stem": "二次函数 y=ax²+bx+c (a≠0) 的图象过点 A(0,m)，B(1,-m)，C(2,n)，D(3,-m)，其中 m，n 为常数，则 m/n 的值为 ____．",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "-3/5",
+    "value": "-3/5"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2024-p03.webp",
+    "page": 3,
+    "year": 2024
+   },
+   "crop": {
+    "page": 3,
+    "x0": 0.085,
+    "x1": 0.905,
+    "y0": 0.195,
+    "y1": 0.255
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2024-16",
+   "year": 2024,
+   "no": 16,
+   "type": "blank",
+   "score": 3,
+   "topic": "T10",
+   "topicName": "图形变换与折叠旋转",
+   "stem": "如图，△ABC 中，∠ACB=90°，CB=5，CA=10，点 D，E 分别在 AC，AB 边上，AE=√5 AD，连接 DE，将 △ADE 沿 DE 翻折，得到 △FDE，连接 CE，CF．若 △CEF 的面积是 △BEC 面积的 2 倍，则 AD= ____．",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "10/3",
+    "value": "10/3"
+   },
+   "answerNote": "本题图形在题干上方且与第 14 题图并排，crop 左侧同时带入第 14 题图",
+   "image": {
+    "src": "pages/2024-p03.webp",
+    "page": 3,
+    "year": 2024
+   },
+   "crop": {
+    "page": 3,
+    "x0": 0.085,
+    "x1": 0.905,
+    "y0": 0.29,
+    "y1": 0.53
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2024-17",
+   "year": 2024,
+   "no": 17,
+   "type": "solution",
+   "score": 5,
+   "topic": "T01",
+   "topicName": "实数与科学记数法",
+   "stem": "计算：|-4|+(-2)⁰-√9．",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2024-p03.webp",
+    "page": 3,
+    "year": 2024
+   },
+   "crop": {
+    "page": 3,
+    "x0": 0.085,
+    "x1": 0.905,
+    "y0": 0.58,
+    "y1": 0.63
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2024-18",
+   "year": 2024,
+   "no": 18,
+   "type": "solution",
+   "score": 5,
+   "topic": "T03",
+   "topicName": "方程与不等式",
+   "stem": "解方程组：\n2x+y=7，\n2x-3y=3．",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2024-p03.webp",
+    "page": 3,
+    "year": 2024
+   },
+   "crop": {
+    "page": 3,
+    "x0": 0.085,
+    "x1": 0.905,
+    "y0": 0.685,
+    "y1": 0.76
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2024-19",
+   "year": 2024,
+   "no": 19,
+   "type": "solution",
+   "score": 6,
+   "topic": "T02",
+   "topicName": "整式与分式运算",
+   "stem": "先化简，再求值：((x+1)/(x-2)+1)÷((2x²-x)/(x²-4))，其中 x=-3．",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2024-p03.webp",
+    "page": 3,
+    "year": 2024
+   },
+   "crop": {
+    "page": 3,
+    "x0": 0.085,
+    "x1": 0.905,
+    "y0": 0.81,
+    "y1": 0.875
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2024-20",
+   "year": 2024,
+   "no": 20,
+   "type": "solution",
+   "score": 6,
+   "topic": "T07",
+   "topicName": "三角形与全等相似",
+   "stem": "如图，△ABC 中，AB=AC，分别以 B，C 为圆心，大于 1/2BC 长为半径画弧，两弧交于点 D，连接 BD，CD，AD，AD 与 BC 交于点 E．\n（1）求证：△ABD ≌ △ACD；\n（2）若 BD=2，∠BDC=120°，求 BC 的长．",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2024-p04.webp",
+    "page": 4,
+    "year": 2024
+   },
+   "crop": {
+    "page": 4,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.282,
+    "y1": 0.53
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2024-21",
+   "year": 2024,
+   "no": 21,
+   "type": "solution",
+   "score": 6,
+   "topic": "T13",
+   "topicName": "概率",
+   "stem": "一个不透明的盒子里装有 4 张书签，分别描绘“春”，“夏”，“秋”，“冬”四个季节，书签除图案外都相同，并将 4 张书签充分搅匀．\n（1）若从盒子中任意抽取 1 张书签，恰好抽到“夏”的概率为 ____ ；\n（2）若从盒子中任意抽取 2 张书签（先抽取 1 张书签，且这张书签不放回，再抽取 1 张书签），求抽取的书签恰好 1 张为“春”，1 张为“秋”的概率．（请用画树状图或列表等方法说明理由）",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2024-p04.webp",
+    "page": 4,
+    "year": 2024
+   },
+   "crop": {
+    "page": 4,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.543,
+    "y1": 0.848
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2024-22",
+   "year": 2024,
+   "no": 22,
+   "type": "solution",
+   "score": 8,
+   "topic": "T12",
+   "topicName": "统计与数据分析",
+   "stem": "某校计划在七年级开展阳光体育锻炼活动，开设以下五个球类项目：A（羽毛球），B（乒乓球），C（篮球），D（排球），E（足球），要求每位学生必须参加，且只能选择其中一个项目．为了了解学生对这五个项目的选择情况，学校从七年级全体学生中随机抽取部分学生进行问卷调查，对调查所得到的数据进行整理、描述和分析，部分信息如下：\n条形统计图（图①）中标出的 A，B，C，E 四个项目的人数依次为 6，18，9，12，D 项目的人数未标出；扇形统计图（图②）中 C 项目占 15%．\n根据以上信息，解决下列问题：\n（1）将图①中的条形统计图补充完整（画图并标注相应数据）；\n（2）图②中项目 E 对应的圆心角的度数为 ____ °；\n（3）根据抽样调查结果，请估计本校七年级 800 名学生中选择项目 B（乒乓球）的人数．",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2024-p05.webp",
+    "page": 5,
+    "year": 2024
+   },
+   "crop": {
+    "page": 5,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.052,
+    "y1": 0.535
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2024-23",
+   "year": 2024,
+   "no": 23,
+   "type": "solution",
+   "score": 8,
+   "topic": "T15",
+   "topicName": "实际应用与建模",
+   "stem": "图①是某种可调节支撑架，BC 为水平固定杆，竖直固定杆 AB ⊥ BC，活动杆 AD 可绕点 A 旋转，CD 为液压可伸缩支撑杆，已知 AB=10 cm，BC=20 cm，AD=50 cm．\n（1）如图②，当活动杆 AD 处于水平状态时，求可伸缩支撑杆 CD 的长度（结果保留根号）；\n（2）如图③，当活动杆 AD 绕点 A 由水平状态按逆时针方向旋转角度 α，且 tan α = 3/4（α 为锐角），求此时可伸缩支撑杆 CD 的长度（结果保留根号）．",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2024-p06.webp",
+    "page": 6,
+    "year": 2024
+   },
+   "crop": {
+    "page": 6,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.054,
+    "y1": 0.446
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2024-24",
+   "year": 2024,
+   "no": 24,
+   "type": "solution",
+   "score": 8,
+   "topic": "T05",
+   "topicName": "反比例函数",
+   "stem": "如图，△ABC 中，AC=BC，∠ACB=90°，A(-2,0)，C(6,0)，反比例函数 y=k/x (k≠0, x>0) 的图象与 AB 交于点 D(m,4)，与 BC 交于点 E．\n（1）求 m，k 的值；\n（2）点 P 为反比例函数 y=k/x (k≠0, x>0) 图象上一动点（点 P 在 D，E 之间运动，不与 D，E 重合），过点 P 作 PM∥AB，交 y 轴于点 M，过点 P 作 PN∥x 轴，交 BC 于点 N，连接 MN，求 △PMN 面积的最大值，并求出此时点 P 的坐标．",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2024-p06.webp",
+    "page": 6,
+    "year": 2024
+   },
+   "crop": {
+    "page": 6,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.483,
+    "y1": 0.911
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2024-25",
+   "year": 2024,
+   "no": 25,
+   "type": "solution",
+   "score": 10,
+   "topic": "T09",
+   "topicName": "圆",
+   "stem": "如图，△ABC 中，AB=4√2，D 为 AB 中点，∠BAC=∠BCD，cos∠ADC=√2/4，⊙O 是 △ACD 的外接圆．\n（1）求 BC 的长；\n（2）求 ⊙O 的半径．",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2024-p07.webp",
+    "page": 7,
+    "year": 2024
+   },
+   "crop": {
+    "page": 7,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.06,
+    "y1": 0.36
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2024-26",
+   "year": 2024,
+   "no": 26,
+   "type": "solution",
+   "score": 10,
+   "topic": "T04",
+   "topicName": "一次函数与坐标系",
+   "stem": "某条城际铁路线共有 A，B，C 三个车站，每日上午均有两班次列车从 A 站驶往 C 站，其中 D1001 次列车从 A 站始发，经停 B 站后到达 C 站，G1002 次列车从 A 站始发，直达 C 站，两个车次的列车在行驶过程中保持各自的行驶速度不变．某校数学学习小组对列车运行情况进行研究，收集到列车运行信息如下表所示．\n列车运行时刻表：D1001 次列车 A 站发车 8:00，B 站到站 9:30、发车 9:50，C 站到站 10:50；G1002 次列车 A 站发车 8:25，途经 B 站不停车，C 站到站 10:30．\n请根据表格中的信息，解答下列问题：\n（1）D1001 次列车从 A 站到 B 站行驶了 ____ 分钟，从 B 站到 C 站行驶了 ____ 分钟；\n（2）记 D1001 次列车的行驶速度为 v₁，离 A 站的路程为 d₁；G1002 次列车的行驶速度为 v₂，离 A 站的路程为 d₂．\n① v₁/v₂ = ____ ；\n② 从上午 8:00 开始计时，时长记为 t 分钟（如：上午 9:15，则 t=75），已知 v₁=240 千米/小时（可换算为 4 千米/分钟），在 G1002 次列车的行驶过程中（25≤t≤150），若 |d₁-d₂|=60，求 t 的值．",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2024-p07.webp",
+    "page": 7,
+    "year": 2024
+   },
+   "crop": {
+    "page": 7,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.386,
+    "y1": 0.868
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2024-27",
+   "year": 2024,
+   "no": 27,
+   "type": "solution",
+   "score": 10,
+   "topic": "T06",
+   "topicName": "二次函数",
+   "stem": "如图①，二次函数 y=x²+bx+c 的图象 C₁ 与开口向下的二次函数图象 C₂ 均过点 A(-1,0)，B(3,0)．\n（1）求图象 C₁ 对应的函数表达式；\n（2）若图象 C₂ 过点 C(0,6)，点 P 位于第一象限，且在图象 C₂ 上，直线 l 过点 P 且与 x 轴平行，与图象 C₂ 的另一个交点为 Q（Q 在 P 左侧），直线 l 与图象 C₁ 的交点为 M，N（N 在 M 左侧）．当 PQ=MP+QN 时，求点 P 的坐标；\n（3）如图②，D，E 分别为二次函数图象 C₁，C₂ 的顶点，连接 AD，过点 A 作 AF ⊥ AD，交图象 C₂ 于点 F，连接 EF，当 EF∥AD 时，求图象 C₂ 对应的函数表达式．",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2024-p08.webp",
+    "page": 8,
+    "year": 2024
+   },
+   "crop": {
+    "page": 8,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.057,
+    "y1": 0.661
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2025-01",
+   "year": 2025,
+   "no": 1,
+   "type": "choice",
+   "score": 3,
+   "topic": "T01",
+   "topicName": "实数与科学记数法",
+   "stem": "下列实数中，比 2 小的数是( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "5"
+    },
+    {
+     "key": "B",
+     "text": "4"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "-1"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "D",
+    "value": "D"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2025-p01.webp",
+    "page": 1,
+    "year": 2025
+   },
+   "crop": {
+    "page": 1,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.402,
+    "y1": 0.465
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2025-02",
+   "year": 2025,
+   "no": 2,
+   "type": "choice",
+   "score": 3,
+   "topic": "T11",
+   "topicName": "视图投影与展开图",
+   "stem": "如图，将直角三角形绕它的一条直角边所在直线旋转一周后形成的几何体是( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "（图形见原图）"
+    },
+    {
+     "key": "B",
+     "text": "（图形见原图）"
+    },
+    {
+     "key": "C",
+     "text": "（图形见原图）"
+    },
+    {
+     "key": "D",
+     "text": "（图形见原图）"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "A",
+    "value": "A"
+   },
+   "answerNote": "四个选项均为立体图形：A 圆锥、B 球、C 圆柱、D 两个圆锥底面重合的组合体；直角三角形绕一条直角边旋转一周得到圆锥",
+   "image": {
+    "src": "pages/2025-p01.webp",
+    "page": 1,
+    "year": 2025
+   },
+   "crop": {
+    "page": 1,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.465,
+    "y1": 0.7
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2025-03",
+   "year": 2025,
+   "no": 3,
+   "type": "choice",
+   "score": 3,
+   "topic": "T01",
+   "topicName": "实数与科学记数法",
+   "stem": "据人民网消息，2025 年第一季度，苏州市货物贸易进出口总值达 63252000 万元，其中，出口 40317000 万元，创历史同期新高，同比增长 11.5%．数据 40317000 用科学记数法可表示为( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.40317×10⁸"
+    },
+    {
+     "key": "B",
+     "text": "4.0317×10⁷"
+    },
+    {
+     "key": "C",
+     "text": "40.317×10⁶"
+    },
+    {
+     "key": "D",
+     "text": "40317×10³"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "B",
+    "value": "B"
+   },
+   "answerNote": "四个选项的数值都等于 40317000，只有 B 符合科学记数法 1≤|a|<10 的形式；原卷数字用分组空格排作“63 252 000”“40 317 000”“0.403 17”“40 317”",
+   "image": {
+    "src": "pages/2025-p01.webp",
+    "page": 1,
+    "year": 2025
+   },
+   "crop": {
+    "page": 1,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.702,
+    "y1": 0.862
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2025-04",
+   "year": 2025,
+   "no": 4,
+   "type": "choice",
+   "score": 3,
+   "topic": "T02",
+   "topicName": "整式与分式运算",
+   "stem": "下列运算正确的是( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "a·a³=a³"
+    },
+    {
+     "key": "B",
+     "text": "a⁶÷a²=a³"
+    },
+    {
+     "key": "C",
+     "text": "(ab)²=a²b²"
+    },
+    {
+     "key": "D",
+     "text": "(a³)²=a⁵"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "C",
+    "value": "C"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2025-p01.webp",
+    "page": 1,
+    "year": 2025
+   },
+   "crop": {
+    "page": 1,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.862,
+    "y1": 0.958
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2025-05",
+   "year": 2025,
+   "no": 5,
+   "type": "choice",
+   "score": 3,
+   "topic": "T07",
+   "topicName": "三角形与全等相似",
+   "stem": "如图，在 A，B 两地间修一条笔直的公路，从 A 地测得公路的走向为北偏东 70°．若 A，B 两地同时开工，要使公路准确接通，则 ∠α 的度数应为( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "100°"
+    },
+    {
+     "key": "B",
+     "text": "105°"
+    },
+    {
+     "key": "C",
+     "text": "110°"
+    },
+    {
+     "key": "D",
+     "text": "115°"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "C",
+    "value": "C"
+   },
+   "answerNote": "第 5 题图与第 8 题图并排浮在选项下方，crop 右上方会带上第 8 题图",
+   "image": {
+    "src": "pages/2025-p02.webp",
+    "page": 2,
+    "year": 2025
+   },
+   "crop": {
+    "page": 2,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.01,
+    "y1": 0.312
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2025-06",
+   "year": 2025,
+   "no": 6,
+   "type": "choice",
+   "score": 3,
+   "topic": "T13",
+   "topicName": "概率",
+   "stem": "一只不透明的袋子中装有 3 个白球和若干个红球，这些球除颜色外都相同，搅匀后从中任意摸出一个球，摸到白球的概率为 3/5，则红球的个数为( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "2"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "4"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "B",
+    "value": "B"
+   },
+   "answerNote": "3/(3+x)=3/5，解得红球 x=2",
+   "image": {
+    "src": "pages/2025-p02.webp",
+    "page": 2,
+    "year": 2025
+   },
+   "crop": {
+    "page": 2,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.318,
+    "y1": 0.422
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2025-07",
+   "year": 2025,
+   "no": 7,
+   "type": "choice",
+   "score": 3,
+   "topic": "T04",
+   "topicName": "一次函数与坐标系",
+   "stem": "声音在空气中传播的速度随温度的变化而变化，科学家测得一定温度下声音传播的速度 v(m/s) 与温度 t(℃) 部分对应数值如下：温度 t(℃) 为 -10，0，10，30 时，声音传播的速度 v(m/s) 分别为 324，330，336，348．研究发现 v，t 满足公式 v=at+b（a，b 为常数，且 a≠0）．当温度 t 为 15 ℃ 时，声音传播的速度 v 为( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "333 m/s"
+    },
+    {
+     "key": "B",
+     "text": "339 m/s"
+    },
+    {
+     "key": "C",
+     "text": "341 m/s"
+    },
+    {
+     "key": "D",
+     "text": "342 m/s"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "B",
+    "value": "B"
+   },
+   "answerNote": "原卷以表格给出数据（含表格，故 figure 为 true）：由 t=0 得 b=330，由 t=10 得 a=0.6，t=15 时 v=330+0.6×15=339",
+   "image": {
+    "src": "pages/2025-p02.webp",
+    "page": 2,
+    "year": 2025
+   },
+   "crop": {
+    "page": 2,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.422,
+    "y1": 0.632
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2025-08",
+   "year": 2025,
+   "no": 8,
+   "type": "choice",
+   "score": 3,
+   "topic": "T10",
+   "topicName": "图形变换与折叠旋转",
+   "stem": "如图，在正方形 ABCD 中，E 为边 AD 的中点，连接 BE，将 △ABE 沿 BE 翻折，得到 △A′BE，连接 A′C，A′D，则下列结论不正确的是( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "A′D∥BE"
+    },
+    {
+     "key": "B",
+     "text": "A′C=√2A′D"
+    },
+    {
+     "key": "C",
+     "text": "△A′CD 的面积=△A′DE 的面积"
+    },
+    {
+     "key": "D",
+     "text": "四边形 A′BED 的面积=△A′BC 的面积"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "D",
+    "value": "D"
+   },
+   "answerNote": "第 8 题图排在页面上部（版面浮动图），为把图和“（第 8 题图）”图注框入，crop 向上延伸到第 5 题图以下，框内会带上第 5 题文字、第 5 题图与第 6、7 题。取值验证：设边长 2，A′=(4/5,8/5)，A′D∥BE、A′C=√2A′D、两三角形面积均为 0.4 都成立，而四边形 A′BED 面积为 1.4、△A′BC 面积为 1.2",
+   "image": {
+    "src": "pages/2025-p02.webp",
+    "page": 2,
+    "year": 2025
+   },
+   "crop": {
+    "page": 2,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.098,
+    "y1": 0.752
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2025-09",
+   "year": 2025,
+   "no": 9,
+   "type": "blank",
+   "score": 3,
+   "topic": "T02",
+   "topicName": "整式与分式运算",
+   "stem": "因式分解：x²-9=____．",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "(x+3)(x-3)",
+    "value": "(x+3)(x-3)"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2025-p02.webp",
+    "page": 2,
+    "year": 2025
+   },
+   "crop": {
+    "page": 2,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.78,
+    "y1": 0.808
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2025-10",
+   "year": 2025,
+   "no": 10,
+   "type": "blank",
+   "score": 3,
+   "topic": "T12",
+   "topicName": "统计与数据分析",
+   "stem": "某篮球队在一次联赛中共进行了 6 场比赛，得分依次为：71，71，65，71，64，66．这组数据的众数为____．",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "71",
+    "value": "71"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2025-p02.webp",
+    "page": 2,
+    "year": 2025
+   },
+   "crop": {
+    "page": 2,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.808,
+    "y1": 0.872
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2025-11",
+   "year": 2025,
+   "no": 11,
+   "type": "blank",
+   "score": 3,
+   "topic": "T02",
+   "topicName": "整式与分式运算",
+   "stem": "若 y=x+1，则代数式 2y-2x+3 的值为____．",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "5",
+    "value": "5"
+   },
+   "answerNote": "2y-2x+3=2(x+1)-2x+3=5",
+   "image": {
+    "src": "pages/2025-p02.webp",
+    "page": 2,
+    "year": 2025
+   },
+   "crop": {
+    "page": 2,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.872,
+    "y1": 0.902
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2025-12",
+   "year": 2025,
+   "no": 12,
+   "type": "blank",
+   "score": 3,
+   "topic": "T04",
+   "topicName": "一次函数与坐标系",
+   "stem": "过 A，B 两点画一次函数 y=-x+2 的图像，已知点 A 的坐标为 (0,2)，则点 B 的坐标可以为____．（填一个符合要求的点的坐标即可）",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "(1,1)",
+    "value": "(1,1)"
+   },
+   "answerNote": "答案不唯一，只要点 B 在直线 y=-x+2 上且不同于 A(0,2)，如 (1,1)、(-1,3)、(2,0)",
+   "image": {
+    "src": "pages/2025-p02.webp",
+    "page": 2,
+    "year": 2025
+   },
+   "crop": {
+    "page": 2,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.902,
+    "y1": 0.958
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2025-13",
+   "year": 2025,
+   "no": 13,
+   "type": "blank",
+   "score": 3,
+   "topic": "T03",
+   "topicName": "方程与不等式",
+   "stem": "已知 x₁，x₂ 是关于 x 的一元二次方程 x²+2x-m=0 的两个实数根，其中 x₁=1，则 x₂=____．",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "-3",
+    "value": "-3"
+   },
+   "answerNote": "把 x₁=1 代入得 1+2-m=0，m=3，方程即 x²+2x-3=0，(x-1)(x+3)=0，故 x₂=-3",
+   "image": {
+    "src": "pages/2025-p03.webp",
+    "page": 3,
+    "year": 2025
+   },
+   "crop": {
+    "page": 3,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.006,
+    "y1": 0.068
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2025-14",
+   "year": 2025,
+   "no": 14,
+   "type": "blank",
+   "score": 3,
+   "topic": "T09",
+   "topicName": "圆",
+   "stem": "“苏州之眼”摩天轮是亚洲最大的水上摩天轮，共设有 28 个回转式太空舱全景轿厢，其示意图如图所示．该摩天轮高 128 m（即最高点离水面平台 MN 的距离），圆心 O 到 MN 的距离为 68 m，摩天轮匀速旋转一圈用时 30 min．某轿厢从点 A 出发，10 min 后到达点 B，此过程中，该轿厢所经过的路径（即弧 AB）长度为____ m．（结果保留 π）",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "40π",
+    "value": "40π"
+   },
+   "answerNote": "半径 R=128-68=60 m，10 min 转过 360°×(10/30)=120°=2π/3，弧长 =60×2π/3=40π m",
+   "image": {
+    "src": "pages/2025-p03.webp",
+    "page": 3,
+    "year": 2025
+   },
+   "crop": {
+    "page": 3,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.068,
+    "y1": 0.388
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2025-15",
+   "year": 2025,
+   "no": 15,
+   "type": "blank",
+   "score": 3,
+   "topic": "T17",
+   "topicName": "尺规作图与操作探究",
+   "stem": "如图，∠MON=60°，以 O 为圆心，2 为半径画弧，分别交 OM，ON 于 A，B 两点，再分别以 A，B 为圆心，√6 为半径画弧，两弧在 ∠MON 内部相交于点 C，作射线 OC，连接 AC，BC，则 tan∠BCO=____．（结果保留根号）",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "√5/5",
+    "value": "√5/5"
+   },
+   "answerNote": "OA=OB=2 且 ∠AOB=60°，故 △OAB 为等边三角形，AB=2；CA=CB=√6，OC 垂直平分 AB 于 M，OM=√3，CM=√(6-1)=√5，BM=1，tan∠BCO=BM/CM=1/√5=√5/5。第 15、16 两题的图并排，crop 右侧会带上第 16 题图",
+   "image": {
+    "src": "pages/2025-p03.webp",
+    "page": 3,
+    "year": 2025
+   },
+   "crop": {
+    "page": 3,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.388,
+    "y1": 0.686
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2025-16",
+   "year": 2025,
+   "no": 16,
+   "type": "blank",
+   "score": 3,
+   "topic": "T18",
+   "topicName": "动点与最值",
+   "stem": "如图，在 △ABC 中，AC=3，BC=2，∠C=60°，D 是线段 BC 上一点（不与端点 B，C 重合），连接 AD，以 AD 为边，在 AD 的右侧作等边三角形 ADE，线段 DE 与线段 AC 交于点 F，则线段 CF 长度的最大值为____．",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "3/4",
+    "value": "3/4"
+   },
+   "answerNote": "第 16 题图在题干上方（版面浮动图，与第 15 题图并排），crop 向上延伸以含图和图注，框内会带上第 15 题的文字与图形。设 CD=2λ（0<λ<1），可算得 CF=(6λ-4λ²)/3，λ=3/4 时取最大值 3/4",
+   "image": {
+    "src": "pages/2025-p03.webp",
+    "page": 3,
+    "year": 2025
+   },
+   "crop": {
+    "page": 3,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.48,
+    "y1": 0.772
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2025-17",
+   "year": 2025,
+   "no": 17,
+   "type": "solution",
+   "score": 5,
+   "topic": "T01",
+   "topicName": "实数与科学记数法",
+   "stem": "计算：|-5|+3²-√16．",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "原式=5+9-4=10，参考答案 10",
+   "image": {
+    "src": "pages/2025-p03.webp",
+    "page": 3,
+    "year": 2025
+   },
+   "crop": {
+    "page": 3,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.832,
+    "y1": 0.896
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2025-18",
+   "year": 2025,
+   "no": 18,
+   "type": "solution",
+   "score": 5,
+   "topic": "T03",
+   "topicName": "方程与不等式",
+   "stem": "解不等式组：{3x+1>x-3, (x-1)/2>x/3}",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "3x+1>x-3 得 x>-2；(x-1)/2>x/3 得 x>3，故解集为 x>3（与参考答案一致）",
+   "image": {
+    "src": "pages/2025-p04.webp",
+    "page": 4,
+    "year": 2025
+   },
+   "crop": {
+    "page": 4,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.006,
+    "y1": 0.112
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2025-19",
+   "year": 2025,
+   "no": 19,
+   "type": "solution",
+   "score": 6,
+   "topic": "T02",
+   "topicName": "整式与分式运算",
+   "stem": "先化简，再求值：(2/(x-1)+1)·(x²-x)/(x²+2x+1)，其中 x=-2．",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "原式=(x+1)/(x-1)·x(x-1)/(x+1)²=x/(x+1)，代入 x=-2 得 2（与参考答案一致）",
+   "image": {
+    "src": "pages/2025-p04.webp",
+    "page": 4,
+    "year": 2025
+   },
+   "crop": {
+    "page": 4,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.196,
+    "y1": 0.285
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2025-20",
+   "year": 2025,
+   "no": 20,
+   "type": "solution",
+   "score": 6,
+   "topic": "T13",
+   "topicName": "概率",
+   "stem": "（本题满分 6 分）为了弘扬社会主义核心价值观，学校决定组织“立鸿鹄之志，做有为少年”主题观影活动，建议同学们利用周末时间自主观看．现有 A，B，C 共 3 部电影，甲、乙 2 位同学分别从中任意选择 1 部电影观看．\n（1）甲同学选择 A 电影的概率为____；\n（2）求甲、乙 2 位同学选择不同电影的概率（请用画树状图或列表等方法说明理由）",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2025-p04.webp",
+    "page": 4,
+    "year": 2025
+   },
+   "crop": {
+    "page": 4,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.344,
+    "y1": 0.535
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2025-21",
+   "year": 2025,
+   "no": 21,
+   "type": "solution",
+   "score": 6,
+   "topic": "T07",
+   "topicName": "三角形与全等相似",
+   "stem": "（本题满分 6 分）如图，C 是线段 AB 的中点，∠A=∠ECB，CD∥BE．\n（1）求证：△DAC≌△ECB；\n（2）连接 DE，若 AB=16，求 DE 的长．",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2025-p04.webp",
+    "page": 4,
+    "year": 2025
+   },
+   "crop": {
+    "page": 4,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.612,
+    "y1": 0.906
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2025-22",
+   "year": 2025,
+   "no": 22,
+   "type": "solution",
+   "score": 8,
+   "topic": "T12",
+   "topicName": "统计与数据分析",
+   "stem": "（本题满分 8 分）随着人工智能的快速发展，初中生使用 AI 大模型辅助学习快速普及，并呈现出多样化趋势．某研究性学习小组采用简单随机抽样的方法，对本校九年级学生一周使用 AI 大模型辅助学习的时间（用 x 表示，单位：min）进行了抽样调查，把所得的数据分组整理，并绘制成频数分布直方图：\n频率分布表：A 组 20≤x<40，0.16；B 组 40≤x<60，0.24；C 组 60≤x<80，0.30；D 组 80≤x<100，0.20；E 组 100≤x≤120，0.10；合计 1．\n根据提供的信息回答问题：\n（1）请把频数分布直方图补充完整（画图后标注相应数据）；\n（2）调查所得数据的中位数落在____组（填组别）；\n（3）该校九年级共有 750 名学生，根据抽样调查结果，估计该校九年级学生一周使用 AI 大模型辅助学习的时间不少于 60 min 的学生人数．",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "原卷频率分布表与频数分布直方图并排为图，表内数据已按原表补入题干文字，直方图（含需补画的 D 组）见裁剪图．",
+   "image": {
+    "src": "pages/2025-p05.webp",
+    "page": 5,
+    "year": 2025
+   },
+   "crop": {
+    "page": 5,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.005,
+    "y1": 0.54
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2025-23",
+   "year": 2025,
+   "no": 23,
+   "type": "solution",
+   "score": 8,
+   "topic": "T05",
+   "topicName": "反比例函数",
+   "stem": "（本题满分 8 分）如图，一次函数 y=2x+4 的图像与 x 轴，y 轴分别交于 A，B 两点，与反比例函数 y=k/x（k≠0，x>0）的图像交于点 C．过点 B 作 x 轴的平行线与反比例函数 y=k/x（k≠0，x>0）的图像交于点 D．连接 CD．\n（1）求 A，B 两点的坐标；\n（2）若△BCD 是以 BD 为底边的等腰三角形，求 k 的值．",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2025-p05.webp",
+    "page": 5,
+    "year": 2025
+   },
+   "crop": {
+    "page": 5,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.556,
+    "y1": 0.945
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2025-24",
+   "year": 2025,
+   "no": 24,
+   "type": "solution",
+   "score": 8,
+   "topic": "T10",
+   "topicName": "图形变换与折叠旋转",
+   "stem": "（本题满分 8 分）\n综合与实践\n小明同学用一副三角板进行自主探究．如图，△ABC 中，∠ACB=90°，CA=CB，△CDE 中，∠DCE=90°，∠E=30°，AB=CE=12 cm．\n【观察感知】\n（1）如图①，将这副三角板的直角顶点和两条直角边分别重合，AB，DE 交于点 F，求∠AFD 的度数和线段 AD 的长．（结果保留根号）\n【探索发现】\n（2）在图①的基础上，保持△CDE 不动，把△ABC 绕点 C 按逆时针方向旋转一定的角度，使得点 A 落在边 DE 上（如图②）．\n①求线段 AD 的长；（结果保留根号）\n②判断 AB 与 DE 的位置关系，并说明理由．",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "含图①（第 24 题图）与图②两幅图，均在同一页，已完整框入．",
+   "image": {
+    "src": "pages/2025-p06.webp",
+    "page": 6,
+    "year": 2025
+   },
+   "crop": {
+    "page": 6,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.005,
+    "y1": 0.681
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2025-25",
+   "year": 2025,
+   "no": 25,
+   "type": "solution",
+   "score": 10,
+   "topic": "T09",
+   "topicName": "圆",
+   "stem": "（本题满分 10 分）如图，在四边形 ABCD 中，BD=CD，∠C=∠BAD．以 AB 为直径的⊙O 经过点 D，且与边 CD 交于点 E，连接 AE，BE．\n（1）求证：BC 为⊙O 的切线；\n（2）若 AB=√10，sin∠AED=√10/10，求 BE 的长．",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2025-p07.webp",
+    "page": 7,
+    "year": 2025
+   },
+   "crop": {
+    "page": 7,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.005,
+    "y1": 0.307
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2025-26",
+   "year": 2025,
+   "no": 26,
+   "type": "solution",
+   "score": 10,
+   "topic": "T18",
+   "topicName": "动点与最值",
+   "stem": "（本题满分 10 分）两个智能机器人在如图所示的 Rt△ABC 区域工作，∠ABC=90°，AB=40 m，BC=30 m，直线 BD 为生产流水线，且 BD 平分△ABC 的面积（即 D 为 AC 中点）．机器人甲从点 A 出发，沿 A→B 的方向以 v₁(m/min) 的速度匀速运动，其所在位置用点 P 表示，机器人乙从点 B 出发，沿 B→C→D 的方向以 v₂(m/min) 的速度匀速运动，其所在位置用点 Q 表示．两个机器人同时出发，设机器人运动的时间为 t(min)，记点 P 到 BD 的距离（即垂线段 PP′ 的长）为 d₁(m)，点 Q 到 BD 的距离（即垂线段 QQ′ 的长）为 d₂(m)．当机器人乙到达终点时，两个机器人立即同时停止运动，此时 d₁=7.5 m．d₂ 与 t 的部分对应数值如下表（t₁<t₂）：t=0，t₁，t₂，5.5 时，d₂=0，16，16，0．\n（1）机器人乙运动的路线长为____ m；\n（2）求 t₂-t₁ 的值；\n（3）当机器人甲、乙到生产流水线 BD 的距离相等（即 d₁=d₂）时，求 t 的值．",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "原卷表格数据已改写为「t=… 时，d₂=…」的文字形式补入题干；裁剪图含第 26 题图与备用图．",
+   "image": {
+    "src": "pages/2025-p07.webp",
+    "page": 7,
+    "year": 2025
+   },
+   "crop": {
+    "page": 7,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.335,
+    "y1": 0.945
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2025-27",
+   "year": 2025,
+   "no": 27,
+   "type": "solution",
+   "score": 10,
+   "topic": "T06",
+   "topicName": "二次函数",
+   "stem": "（本题满分 10 分）如图，二次函数 y=-x²+2x+3 的图像与 x 轴交于 A，B 两点（点 A 在点 B 的左侧），与 y 轴交于点 C，作直线 BC．M(m，y₁)，N(m+2，y₂) 为二次函数 y=-x²+2x+3 图像上两点．\n（1）求直线 BC 对应函数的表达式；\n（2）试判断是否存在实数 m 使得 y₁+2y₂=10．若存在，求出 m 的值；若不存在，请说明理由．\n（3）已知 P 是二次函数 y=-x²+2x+3 图像上一点（不与点 M，N 重合），且点 P 的横坐标为 1-m，作△MNP．若直线 BC 与线段 MN，MP 分别交于点 D，E，且△MDE 与△MNP 的面积的比为 1：4，请直接写出所有满足条件的 m 的值．",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "裁剪图含第 27 题图与备用图；第（2）问中「y₁+2y₂=10」的常数被扫描水印压住，已据答案页（答案第 7 页）核对为 10．",
+   "image": {
+    "src": "pages/2025-p08.webp",
+    "page": 8,
+    "year": 2025
+   },
+   "crop": {
+    "page": 8,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.005,
+    "y1": 0.585
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2026-01",
+   "year": 2026,
+   "no": 1,
+   "type": "choice",
+   "score": 3,
+   "topic": "T01",
+   "topicName": "实数与科学记数法",
+   "stem": "-2 的相反数为( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "2"
+    },
+    {
+     "key": "B",
+     "text": "-2"
+    },
+    {
+     "key": "C",
+     "text": "1/2"
+    },
+    {
+     "key": "D",
+     "text": "-1/2"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "A",
+    "value": "A"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2026-p01.webp",
+    "page": 1,
+    "year": 2026
+   },
+   "crop": {
+    "page": 1,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.152,
+    "y1": 0.21
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2026-02",
+   "year": 2026,
+   "no": 2,
+   "type": "choice",
+   "score": 3,
+   "topic": "T01",
+   "topicName": "实数与科学记数法",
+   "stem": "根据苏州市统计局公报显示，截止 2025 年末，苏州市常住人口约 1305 万人，比上年末增长 0.5%，常住人口城镇化率达 82.9%，比上年提高 0.2 个百分点．数据“13050000”用科学记数法可表示为( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "1.305×10⁶"
+    },
+    {
+     "key": "B",
+     "text": "13.05×10⁶"
+    },
+    {
+     "key": "C",
+     "text": "1.305×10⁷"
+    },
+    {
+     "key": "D",
+     "text": "13.05×10⁷"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "C",
+    "value": "C"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2026-p01.webp",
+    "page": 1,
+    "year": 2026
+   },
+   "crop": {
+    "page": 1,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.218,
+    "y1": 0.29
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2026-03",
+   "year": 2026,
+   "no": 3,
+   "type": "choice",
+   "score": 3,
+   "topic": "T11",
+   "topicName": "视图投影与展开图",
+   "stem": "下列硬纸片可以沿虚线折叠成长方体纸盒的是( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "（展开图 A）"
+    },
+    {
+     "key": "B",
+     "text": "（展开图 B）"
+    },
+    {
+     "key": "C",
+     "text": "（展开图 C）"
+    },
+    {
+     "key": "D",
+     "text": "（展开图 D）"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "B",
+    "value": "B"
+   },
+   "answerNote": "四个选项均为展开图，选项内容只在图中；D 带一个拐角，B 为 1-4-1 型可折成长方体",
+   "image": {
+    "src": "pages/2026-p01.webp",
+    "page": 1,
+    "year": 2026
+   },
+   "crop": {
+    "page": 1,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.296,
+    "y1": 0.598
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2026-04",
+   "year": 2026,
+   "no": 4,
+   "type": "choice",
+   "score": 3,
+   "topic": "T12",
+   "topicName": "统计与数据分析",
+   "stem": "一组数据 2，m，3，3，5 的平均数为 3，则 m 的值为( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "5"
+    },
+    {
+     "key": "B",
+     "text": "4"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "2"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "D",
+    "value": "D"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2026-p01.webp",
+    "page": 1,
+    "year": 2026
+   },
+   "crop": {
+    "page": 1,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.6,
+    "y1": 0.643
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2026-05",
+   "year": 2026,
+   "no": 5,
+   "type": "choice",
+   "score": 3,
+   "topic": "T07",
+   "topicName": "三角形与全等相似",
+   "stem": "如图，△ABC 中，∠A=55°，∠ACB=65°，延长 BC 至 D，过 C 作 CE∥AB，则∠DCE 的度数是( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "50°"
+    },
+    {
+     "key": "B",
+     "text": "55°"
+    },
+    {
+     "key": "C",
+     "text": "60°"
+    },
+    {
+     "key": "D",
+     "text": "65°"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "C",
+    "value": "C"
+   },
+   "answerNote": "第 5 题图排在 Q4 上方（版面浮动图），为保证图形入 crop，裁剪框内会带上 Q4 的两行文字",
+   "image": {
+    "src": "pages/2026-p01.webp",
+    "page": 1,
+    "year": 2026
+   },
+   "crop": {
+    "page": 1,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.465,
+    "y1": 0.685
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2026-06",
+   "year": 2026,
+   "no": 6,
+   "type": "choice",
+   "score": 3,
+   "topic": "T02",
+   "topicName": "整式与分式运算",
+   "stem": "若 (x+4)²-1=(x+m)(x+n)，其中 m>n，则 m-n 的值为",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "2"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "4"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "B",
+    "value": "B"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2026-p01.webp",
+    "page": 1,
+    "year": 2026
+   },
+   "crop": {
+    "page": 1,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.691,
+    "y1": 0.742
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2026-07",
+   "year": 2026,
+   "no": 7,
+   "type": "choice",
+   "score": 3,
+   "topic": "T03",
+   "topicName": "方程与不等式",
+   "stem": "《九章算术》中有一道“雀燕集称之衡”问题：“今有五雀、六燕，集称之衡．雀俱重，燕俱轻．一雀一燕交而处，衡适平．并燕、雀重一斤．问燕、雀一枚各重几何？”题意是：现有 5 只雀，6 只燕，将雀和燕分别聚集到一起称重．聚在一起的雀重，聚在一起的燕轻．若将其中 1 只雀和 1 只燕互换位置，则二者轻重相同．已知 5 只雀和 6 只燕总重 1 斤(注：中国古代 1 斤=16 两)．则 1 只雀和 1 只燕分别重多少？若假设每只雀、燕的重量分别为 x，y 两，根据题意，可列出的方程组为( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "{4x+y=5y+x, 5x+6y=16}"
+    },
+    {
+     "key": "B",
+     "text": "{5x+y=6y+x, 5x+6y=16}"
+    },
+    {
+     "key": "C",
+     "text": "{4x+y=5y+x, x+y=16}"
+    },
+    {
+     "key": "D",
+     "text": "{5x+y=6y+x, x+y=16}"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "A",
+    "value": "A"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2026-p01.webp",
+    "page": 1,
+    "year": 2026
+   },
+   "crop": {
+    "page": 1,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.745,
+    "y1": 0.906
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2026-08",
+   "year": 2026,
+   "no": 8,
+   "type": "choice",
+   "score": 3,
+   "topic": "T18",
+   "topicName": "动点与最值",
+   "stem": "如图，在矩形 ABCD 中，AB=3，BC=2，E 是 AB 边上的动点(点 E 在 A，B 之间运动，不与 A，B 重合)，过 E 作 CE 的垂线交 AD 边于点 F，则 AE+AF 的最大值是( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "21/8"
+    },
+    {
+     "key": "B",
+     "text": "3"
+    },
+    {
+     "key": "C",
+     "text": "25/8"
+    },
+    {
+     "key": "D",
+     "text": "27/8"
+    }
+   ],
+   "answer": {
+    "kind": "letter",
+    "raw": "C",
+    "value": "C"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2026-p02.webp",
+    "page": 2,
+    "year": 2026
+   },
+   "crop": {
+    "page": 2,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.08,
+    "y1": 0.306
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2026-09",
+   "year": 2026,
+   "no": 9,
+   "type": "blank",
+   "score": 3,
+   "topic": "T01",
+   "topicName": "实数与科学记数法",
+   "stem": "若 √(x-3) 有意义，则 x 的取值范围是______.",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "x≥3",
+    "value": "x≥3"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2026-p02.webp",
+    "page": 2,
+    "year": 2026
+   },
+   "crop": {
+    "page": 2,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.336,
+    "y1": 0.362
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2026-10",
+   "year": 2026,
+   "no": 10,
+   "type": "blank",
+   "score": 3,
+   "topic": "T04",
+   "topicName": "一次函数与坐标系",
+   "stem": "点 P(-2,a) 在一次函数 y=2x+1 的图像上，则 a 的值为______.",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "-3",
+    "value": "-3"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2026-p02.webp",
+    "page": 2,
+    "year": 2026
+   },
+   "crop": {
+    "page": 2,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.374,
+    "y1": 0.399
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2026-11",
+   "year": 2026,
+   "no": 11,
+   "type": "blank",
+   "score": 3,
+   "topic": "T13",
+   "topicName": "概率",
+   "stem": "一只不透明的袋子中装有 4 个白球、3 个黄球和 n 个红球，这些球除颜色外都相同，搅匀后从中任意摸出一个球，要使摸出红球的可能性最小，n 的值可以是______．(填写一个符合要求的正整数即可)",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "1",
+    "value": "1"
+   },
+   "answerNote": "填空开放题，填 1（或任何小于 4 的正整数，如 2、3 亦可使红球数最少），参考答案给 1",
+   "image": {
+    "src": "pages/2026-p02.webp",
+    "page": 2,
+    "year": 2026
+   },
+   "crop": {
+    "page": 2,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.405,
+    "y1": 0.45
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2026-12",
+   "year": 2026,
+   "no": 12,
+   "type": "blank",
+   "score": 3,
+   "topic": "T02",
+   "topicName": "整式与分式运算",
+   "stem": "若 2x+y+2=0，则代数式 x+(1/2)y+3 的值为______.",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "2",
+    "value": "2"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2026-p02.webp",
+    "page": 2,
+    "year": 2026
+   },
+   "crop": {
+    "page": 2,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.452,
+    "y1": 0.484
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2026-13",
+   "year": 2026,
+   "no": 13,
+   "type": "blank",
+   "score": 3,
+   "topic": "T17",
+   "topicName": "尺规作图与操作探究",
+   "stem": "如图，Rt△ABC 中，∠ACB=90°，BC=6，分别以点 A，B 为圆心，大于 1/2 AB 的长为半径画弧，两弧相交于点 D，E．过 D，E 两点作直线，分别交 AB，AC 于点 F，G，连接 CF．若 CF=5，则 AG=______.",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "25/4",
+    "value": "25/4"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2026-p02.webp",
+    "page": 2,
+    "year": 2026
+   },
+   "crop": {
+    "page": 2,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.492,
+    "y1": 0.752
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2026-14",
+   "year": 2026,
+   "no": 14,
+   "type": "blank",
+   "score": 3,
+   "topic": "T09",
+   "topicName": "圆",
+   "stem": "苏州园林中的月洞门(如图①)，形如满月，通过“框景”手法将自然月华与人文意境交融，核心寓意是“圆满”、“圆融”与“天人合一”．某月洞门示意图如图②所示，其内廓由弧 ABC，线段 CD，DE，EA 四部分构成，AE，CD 分别垂直于地面 l．经测量，该月洞门的最高点 B 到地面的距离为 21 分米，AE=CD=3 分米，DE=12 分米，则弧 ABC 所在圆的半径为______分米.",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "10",
+    "value": "10"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2026-p02.webp",
+    "page": 2,
+    "year": 2026
+   },
+   "crop": {
+    "page": 2,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.57,
+    "y1": 0.868
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2026-15",
+   "year": 2026,
+   "no": 15,
+   "type": "blank",
+   "score": 3,
+   "topic": "T06",
+   "topicName": "二次函数",
+   "stem": "如图，关于 x 的二次函数 y=x²-2mx+m²+1 的图像为抛物线 C，直线 y=a 与抛物线 C 交于 A，B 两点，过抛物线 C 的顶点作 x 轴的平行线 l，过 A，B 分别作 l 的垂线，垂足为 M，N．若四边形 ABNM 为正方形，则 a=______.",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "5",
+    "value": "5"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2026-p03.webp",
+    "page": 3,
+    "year": 2026
+   },
+   "crop": {
+    "page": 3,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.085,
+    "y1": 0.36
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2026-16",
+   "year": 2026,
+   "no": 16,
+   "type": "blank",
+   "score": 3,
+   "topic": "T10",
+   "topicName": "图形变换与折叠旋转",
+   "stem": "如图，在等边△ABC 中，D，E 分别是 AB，AC 边上的点，AB=2．将△ADE 沿 DE 翻折得到△A′DE，若点 A′恰好落在边 BC 上，则线段 AD 长度的最小值为______.",
+   "options": null,
+   "answer": {
+    "kind": "value",
+    "raw": "4√3-6",
+    "value": "4√3-6"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2026-p03.webp",
+    "page": 3,
+    "year": 2026
+   },
+   "crop": {
+    "page": 3,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.165,
+    "y1": 0.41
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": null,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2026-17",
+   "year": 2026,
+   "no": 17,
+   "type": "solution",
+   "score": 5,
+   "topic": "T01",
+   "topicName": "实数与科学记数法",
+   "stem": "（5分）计算：(π-1)⁰+√9+|-5|",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2026-p03.webp",
+    "page": 3,
+    "year": 2026
+   },
+   "crop": {
+    "page": 3,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.436,
+    "y1": 0.463
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2026-18",
+   "year": 2026,
+   "no": 18,
+   "type": "solution",
+   "score": 5,
+   "topic": "T03",
+   "topicName": "方程与不等式",
+   "stem": "（5分）解不等式组：{2x-1>3x-5, (x+1)/2-x/3>1/6}",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2026-p03.webp",
+    "page": 3,
+    "year": 2026
+   },
+   "crop": {
+    "page": 3,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.58,
+    "y1": 0.64
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2026-19",
+   "year": 2026,
+   "no": 19,
+   "type": "solution",
+   "score": 6,
+   "topic": "T02",
+   "topicName": "整式与分式运算",
+   "stem": "（6分）先化简，再求值：(x²-2x+1)/(x²-1)÷(1/x-1/(x+1))，其中 x=3．",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2026-p03.webp",
+    "page": 3,
+    "year": 2026
+   },
+   "crop": {
+    "page": 3,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.73,
+    "y1": 0.775
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2026-20",
+   "year": 2026,
+   "no": 20,
+   "type": "solution",
+   "score": 6,
+   "topic": "T13",
+   "topicName": "概率",
+   "stem": "为传承红色基因，弘扬革命文化，学校团委倾情推出“青春荟萃·追光少年”特别活动，邀你奔赴一场青春与红色记忆的邂逅．活动项目如下表所示：\nA：红色光影——革命事迹影展；B：红色工坊——袖章主题手作；C：红色出发——重走红色五卅；D：红色讲述——苏州解放故事．\n甲、乙两位同学分别从 A、B、C、D 四个项目中任意选择一个项目参加．\n（1）甲同学选择项目 C 的概率为____；\n（2）求甲、乙两位同学选择相同项目的概率．（请用树状图或列表等方法说明理由）",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2026-p04.webp",
+    "page": 4,
+    "year": 2026
+   },
+   "crop": {
+    "page": 4,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.08,
+    "y1": 0.295
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2026-21",
+   "year": 2026,
+   "no": 21,
+   "type": "solution",
+   "score": 6,
+   "topic": "T08",
+   "topicName": "四边形与多边形",
+   "stem": "如图，在▱ABCD 中，点 E，F 分别是边 AD，BC 的中点．\n（1）求证：四边形 BFDE 是平行四边形；\n（2）若∠ABC=60°，AB=4，BC=6，求▱BFDE 的面积．",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2026-p04.webp",
+    "page": 4,
+    "year": 2026
+   },
+   "crop": {
+    "page": 4,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.38,
+    "y1": 0.555
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2026-22",
+   "year": 2026,
+   "no": 22,
+   "type": "solution",
+   "score": 8,
+   "topic": "T12",
+   "topicName": "统计与数据分析",
+   "stem": "某校为了解八年级学生的课外阅读一周累计时长，随机抽取了该校八年级部分学生进行问卷调查，对调查所得到的数据进行整理、描述和分析，部分信息如下（统计表和扇形统计图见下图）：\nA 组：0<t≤60，8 人；B 组：60<t≤120，12 人；C 组：120<t≤180，25 人；D 组：180<t≤240，m 人；E 组：t≥240，6 人．\n请根据以上信息，完成下列问题：\n（1）上述图表中，m=____，n=____；\n（2）在扇形统计图中，“C 组”所对应的扇形的圆心角为____°；\n（3）若该校八年级学生一共有 1020 人，请估计该校八年级课外阅读一周累计时长超过 120 分钟的学生人数．",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2026-p04.webp",
+    "page": 4,
+    "year": 2026
+   },
+   "crop": {
+    "page": 4,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.58,
+    "y1": 0.88
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2026-23",
+   "year": 2026,
+   "no": 23,
+   "type": "solution",
+   "score": 8,
+   "topic": "T05",
+   "topicName": "反比例函数",
+   "stem": "如图，一次函数 y=ax+b 的图像经过点 A(-4,0)，B(0,2)，点 P 在一次函数的图像上，过点 P 分别作 x 轴和 y 轴的平行线交反比例函数 y=k/x(k>0,x>0) 的图像于 M，N 两点，连接 MN．\n（1）求 a，b 的值；\n（2）若△PMN 是腰长为 3 的等腰直角三角形，求点 P 的坐标和 k 的值．",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2026-p05.webp",
+    "page": 5,
+    "year": 2026
+   },
+   "crop": {
+    "page": 5,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.085,
+    "y1": 0.362
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2026-24",
+   "year": 2026,
+   "no": 24,
+   "type": "solution",
+   "score": 8,
+   "topic": "T10",
+   "topicName": "图形变换与折叠旋转",
+   "stem": "如图①，点 O 位于竖直墙面 l 上，平面镜 AB 与墙面 l 平行，从点 O 射出一束激光，经过平面镜 AB 的反射，在墙面 l 上形成一个光点 C，OC 所在直线垂直于水平面．入射光线 OP 与平面镜 AB 的夹角∠OPA=60°．（根据光的反射定律可知：反射光线与镜面的夹角等于入射光线与镜面的夹角）\n（1）求证：△OPC 是等边三角形；\n（2）如图②，将图①中的平面镜 AB 绕点 P 顺时针旋转 7.5° 到 A′B′ 位置，入射光线 OP 经过平面镜的反射后，在墙面 l 上形成光点 E，点 E 在直线 OC 上．\n①∠OPE=____°；\n②若 OC=60 厘米，求光点向下移动的距离 CE 的长．（结果保留根号）",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2026-p05.webp",
+    "page": 5,
+    "year": 2026
+   },
+   "crop": {
+    "page": 5,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.43,
+    "y1": 0.825
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2026-25",
+   "year": 2026,
+   "no": 25,
+   "type": "solution",
+   "score": 10,
+   "topic": "T09",
+   "topicName": "圆",
+   "stem": "如图，P 是以 AB 为直径的⊙O 外一点，C 为⊙O 上的一点，PA 是⊙O 的切线，BC∥OP，D 为 OB 的中点，连接 DP 交 OC 于 E．\n（1）求证：PC 是⊙O 的切线；\n（2）若 OA=2，PA=4．\n①求 BC 的长；\n②求 tan∠PEC 的值．",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2026-p06.webp",
+    "page": 6,
+    "year": 2026
+   },
+   "crop": {
+    "page": 6,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.08,
+    "y1": 0.29
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2026-26",
+   "year": 2026,
+   "no": 26,
+   "type": "solution",
+   "score": 10,
+   "topic": "T15",
+   "topicName": "实际应用与建模",
+   "stem": "如图①，对某条笔直道路的三个路口的红绿灯情况进行观测发现：路口 A，C 的绿灯持续时间为 40 秒，红灯持续时间为 40 秒；路口 B 的绿灯持续时间为 30 秒，红灯持续时间为 30 秒．各路口红绿灯随时间 t(秒)的变化情况如图②所示，例如当 t=10 时，路口 A 为绿灯，路口 B 为红灯，路口 C 为绿灯．已知路口 A 到路口 B，C 的距离分别为 600 米和 1000 米．（为了研究方便，黄灯时间和路口宽度忽略不计）\n请根据上述信息，解决下列问题：\n（1）甲驾驶汽车在道路上以 15 米/秒的速度匀速行驶，且恰好在绿灯刚亮起时(即 t=0)通过 A 路口，请判断其是否能不停车通过 B 路口，并说明理由；\n（2）乙驾驶汽车在道路上以速度 v(米/秒)匀速行驶，且恰好在绿灯亮起 10 秒时(即 t=10)通过 A 路口，若其能在 100 秒前(含 100 秒，即 t≤100)不停车连续通过 B，C 两个路口，求其行驶速度 v 的取值范围；\n（3）对于匀速行驶的汽车，是否存在速度 v(米/秒)，使得该车在 0~20 秒内(含 0 秒和 20 秒)任意时刻通过 A 路口后，都能在 180 秒前(含 180 秒，即 t≤180)不停车连续通过 B，C 两个路口．若存在，请直接写出 v 的取值范围；若不存在，请说明理由．\n（说明：不停车通过路口是指到达路口时，路口为绿灯状态．）",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2026-p07.webp",
+    "page": 7,
+    "year": 2026
+   },
+   "crop": {
+    "page": 7,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.08,
+    "y1": 0.665
+   },
+   "extras": [],
+   "figure": true,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  },
+  {
+   "id": "2026-27",
+   "year": 2026,
+   "no": 27,
+   "type": "solution",
+   "score": 10,
+   "topic": "T16",
+   "topicName": "规律探究与新定义",
+   "stem": "将一个二次函数 y=ax²+bx+c 与一个一次函数 y=mx+n 求和，可以得到一个新的二次函数 y=ax²+(b+m)x+(c+n)，我们将这种得到新二次函数的方法叫做二次函数对一次函数的“吸收”．“吸收”得到的新二次函数叫做“吸收函数”．\n（1）若二次函数 y=x² 对一次函数 y=mx+n“吸收”，所得“吸收函数”的图像与 x 轴的交点坐标为(-2,0)，(4,0)，求 m，n 的值；\n（2）已知二次函数 y=x²+2x-3 对一次函数 y=mx+n“吸收”．\n①若所得“吸收函数”的最小值与 y=x²+2x-3 的最小值相等，求 n 的取值范围；\n②若所得“吸收函数”的图像顶点为 M，且与一次函数 y=mx+n 的图像交于 A，B 两点．当△ABM 的面积为 4 时，求 m 的值．",
+   "options": null,
+   "answer": {
+    "kind": "manual",
+    "raw": "见原卷",
+    "value": "见原卷"
+   },
+   "answerNote": "",
+   "image": {
+    "src": "pages/2026-p08.webp",
+    "page": 8,
+    "year": 2026
+   },
+   "crop": {
+    "page": 8,
+    "x0": 0.02,
+    "x1": 0.99,
+    "y0": 0.086,
+    "y1": 0.382
+   },
+   "extras": [],
+   "figure": false,
+   "pdfPage": 9,
+   "curated": true,
+   "stemQuality": "verified"
+  }
+ ]
+}

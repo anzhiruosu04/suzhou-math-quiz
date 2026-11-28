@@ -1,0 +1,207 @@
+{
+  "2023-01": {
+    "stem": "有理数 2/3 的相反数是",
+    "options": [
+      {"key": "A", "text": "-2/3"},
+      {"key": "B", "text": "3/2"},
+      {"key": "C", "text": "-3/2"},
+      {"key": "D", "text": "±2/3"}
+    ],
+    "figure": false,
+    "crop": {"page": 1, "x0": 0.02, "x1": 0.99, "y0": 0.374, "y1": 0.466},
+    "answer": "A",
+    "stemQuality": "verified"
+  },
+  "2023-02": {
+    "stem": "古典园林中的花窗通常利用对称构图，体现对称美.下面四个花窗图案，既是轴对称图形又是中心对称图形的是",
+    "options": [
+      {"key": "A", "text": "（图形见原图）"},
+      {"key": "B", "text": "（图形见原图）"},
+      {"key": "C", "text": "（图形见原图）"},
+      {"key": "D", "text": "（图形见原图）"}
+    ],
+    "figure": true,
+    "crop": {"page": 1, "x0": 0.02, "x1": 0.99, "y0": 0.467, "y1": 0.630},
+    "answer": "C",
+    "answerNote": "四个选项均为花窗图案，选项内容只在图中：A 只轴对称（非中心对称），B 无对称性，C 的菱形网格图案既是轴对称又是中心对称，D 为五瓣花只轴对称",
+    "stemQuality": "verified"
+  },
+  "2023-03": {
+    "stem": "如图，在正方形网格内，线段 PQ 的两个端点都在格点上，网格内另有 A，B，C，D 四个格点，下面四个结论中，正确的是",
+    "options": [
+      {"key": "A", "text": "连接 AB，则 AB∥PQ"},
+      {"key": "B", "text": "连接 BC，则 BC∥PQ"},
+      {"key": "C", "text": "连接 BD，则 BD⊥PQ"},
+      {"key": "D", "text": "连接 AD，则 AD⊥PQ"}
+    ],
+    "figure": true,
+    "crop": {"page": 1, "x0": 0.02, "x1": 0.99, "y0": 0.632, "y1": 0.812},
+    "answer": "B",
+    "answerNote": "按网格取格点坐标（1 格为 1）：P(4,0)、Q(0,2)、A(4,3)、B(3,4)、C(1,5)、D(5,6)（行自上而下），PQ 方向为(2,-1)；BC 同向，故 BC∥PQ；BD 方向(1,1)、AD 方向(1,3)均不与 PQ 垂直",
+    "stemQuality": "verified"
+  },
+  "2023-04": {
+    "stem": "今天是父亲节，小东同学准备送给父亲一个小礼物.已知礼物外包装的主视图如图所示，则该礼物的外包装不可能是",
+    "options": [
+      {"key": "A", "text": "长方体"},
+      {"key": "B", "text": "正方体"},
+      {"key": "C", "text": "圆柱"},
+      {"key": "D", "text": "三棱锥"}
+    ],
+    "figure": true,
+    "crop": {"page": 1, "x0": 0.02, "x1": 0.99, "y0": 0.814, "y1": 0.945},
+    "answer": "D",
+    "answerNote": "主视图为正方形（图右）；长方体、正方体、正放的圆柱主视图都可能是正方形，三棱锥的主视图不可能是正方形",
+    "stemQuality": "verified"
+  },
+  "2023-05": {
+    "stem": "下列运算正确的是",
+    "options": [
+      {"key": "A", "text": "a³-a²=a"},
+      {"key": "B", "text": "a³·a²=a⁵"},
+      {"key": "C", "text": "a³÷a²=1"},
+      {"key": "D", "text": "(a³)²=a⁵"}
+    ],
+    "figure": false,
+    "crop": {"page": 2, "x0": 0.02, "x1": 0.99, "y0": 0.001, "y1": 0.067},
+    "answer": "B",
+    "answerNote": "A 选项中间的运算符在扫描件上是一短横（读作减号），右侧只有一个 a，不存在上标；B 正确（同底数幂相乘指数相加 a⁵），C 应为 a，D 应为 a⁶",
+    "stemQuality": "verified"
+  },
+  "2023-06": {
+    "stem": "如图，转盘中四个扇形的面积都相等，任意转动这个转盘 1 次，当转盘停止转动时，指针落在灰色区域的概率是",
+    "options": [
+      {"key": "A", "text": "1/4"},
+      {"key": "B", "text": "1/3"},
+      {"key": "C", "text": "1/2"},
+      {"key": "D", "text": "3/4"}
+    ],
+    "figure": true,
+    "crop": {"page": 2, "x0": 0.02, "x1": 0.99, "y0": 0.068, "y1": 0.230},
+    "answer": "C",
+    "answerNote": "转盘被分成 4 个面积相等的扇形，灰色 2 个（左右各一），故概率为 2/4=1/2",
+    "stemQuality": "verified"
+  },
+  "2023-07": {
+    "stem": "如图，在平面直角坐标系中，点 A 的坐标为(9，0)，点 C 的坐标为(0，3)，以 OA，OC 为边作矩形 OABC.动点 E，F 分别从点 O，B 同时出发，以每秒 1 个单位长度的速度沿 OA，BC 向终点 A，C 移动.当移动时间为 4 秒时，AC·EF 的值为",
+    "options": [
+      {"key": "A", "text": "√10"},
+      {"key": "B", "text": "9√10"},
+      {"key": "C", "text": "15"},
+      {"key": "D", "text": "30"}
+    ],
+    "figure": true,
+    "crop": {"page": 2, "x0": 0.02, "x1": 0.99, "y0": 0.236, "y1": 0.545},
+    "answer": "D",
+    "answerNote": "O(0,0)、A(9,0)、B(9,3)、C(0,3)；4 秒时 E(4,0)、F(5,3)，AC=3√10，EF=√10，AC·EF=30。第 7、8 两题的图左右并排在同一行，crop 为保证“（第 7 题）”图注完整会带入右侧第 8 题图（两图同高，无法按 y 分开）",
+    "stemQuality": "verified"
+  },
+  "2023-08": {
+    "stem": "如图，AB 是半圆 O 的直径，点 C，D 在半圆上，⌒CD=⌒DB，连接 OC，CA，OD，过点 B 作 EB⊥AB，交 OD 的延长线于点 E.设△OAC 的面积为 S₁，△OBE 的面积为 S₂，若 S₁/S₂=2/3，则 tan∠ACO 的值为",
+    "options": [
+      {"key": "A", "text": "√2"},
+      {"key": "B", "text": "2√2/3"},
+      {"key": "C", "text": "7/5"},
+      {"key": "D", "text": "3/2"}
+    ],
+    "figure": true,
+    "crop": {"page": 2, "x0": 0.02, "x1": 0.99, "y0": 0.370, "y1": 0.735},
+    "answer": "A",
+    "answerNote": "第 8 题图排在第 7、8 题题干之间（版面浮动图），与第 7 题图左右并排，crop 向上延伸至 0.386 以框入本图及“（第 8 题）”图注，故同时带入第 7 题图与图注；设∠DOB=φ，则 S₁/S₂=2cos²φ=2/3，∠ACO=φ，tan∠ACO=√2",
+    "stemQuality": "verified"
+  },
+  "2023-09": {
+    "stem": "若 √(x+1) 有意义，则 x 的取值范围是 ____.",
+    "options": null,
+    "figure": false,
+    "crop": {"page": 2, "x0": 0.02, "x1": 0.99, "y0": 0.776, "y1": 0.809},
+    "answer": "x≥-1",
+    "stemQuality": "verified"
+  },
+  "2023-10": {
+    "stem": "因式分解：a²+ab=____.",
+    "options": null,
+    "figure": false,
+    "crop": {"page": 2, "x0": 0.02, "x1": 0.99, "y0": 0.811, "y1": 0.845},
+    "answer": "a(a+b)",
+    "stemQuality": "verified"
+  },
+  "2023-11": {
+    "stem": "分式方程 (x+1)/x=2/3 的解为 x=____.",
+    "options": null,
+    "figure": false,
+    "crop": {"page": 2, "x0": 0.02, "x1": 0.99, "y0": 0.847, "y1": 0.889},
+    "answer": "-3",
+    "answerNote": "去分母得 3(x+1)=2x，解得 x=-3，代回分母 x≠0 成立",
+    "stemQuality": "verified"
+  },
+  "2023-12": {
+    "stem": "在比例尺为 1:8 000 000 的地图上，量得 A，B 两地在地图上的距离为 3.5 厘米，即实际距离为 28 000 000 厘米.数据 28 000 000 用科学记数法可表示为 ____.",
+    "options": null,
+    "figure": false,
+    "crop": {"page": 2, "x0": 0.02, "x1": 0.99, "y0": 0.897, "y1": 0.953},
+    "answer": "2.8×10⁷",
+    "stemQuality": "verified"
+  },
+  "2023-13": {
+    "stem": "小惠同学根据某市统计局发布的 2023 年第一季度高新技术产业产值数据，绘制了如图所示的扇形统计图，则“新材料”所对应扇形的圆心角度数是 ____°.",
+    "options": null,
+    "figure": true,
+    "crop": {"page": 3, "x0": 0.02, "x1": 0.99, "y0": 0.001, "y1": 0.223},
+    "answer": "72",
+    "answerNote": "扇形统计图：其他 18%、电子及通信产业 34%、新材料 20%、智能装备 28%，20%×360°=72°",
+    "stemQuality": "verified"
+  },
+  "2023-14": {
+    "stem": "已知一次函数 y=kx+b 的图象经过点(1，3)和(-1，2)，则 k²-b²=____.",
+    "options": null,
+    "figure": false,
+    "crop": {"page": 3, "x0": 0.02, "x1": 0.99, "y0": 0.226, "y1": 0.258},
+    "answer": "-6",
+    "answerNote": "k+b=3，-k+b=2 得 b=5/2、k=1/2，k²-b²=1/4-25/4=-6",
+    "stemQuality": "verified"
+  },
+  "2023-15": {
+    "stem": "如图，在▱ABCD 中，AB=√3+1，BC=2，AH⊥CD，垂足为 H，AH=√3.以点 A 为圆心，AH 长为半径画弧.与 AB，AC，AD 分别交于点 E，F，G.若用扇形 AEF 围成一个圆锥的侧面，记这个圆锥底面圆的半径为 r₁；用扇形 AHG 围成另一个圆锥的侧面，记这个圆锥底面圆的半径为 r₂，则 r₁-r₂=____.（结果保留根号）",
+    "options": null,
+    "figure": true,
+    "crop": {"page": 3, "x0": 0.02, "x1": 0.99, "y0": 0.260, "y1": 0.569},
+    "answer": "√3/24",
+    "answerNote": "AB=√3+1 时 D 在 H 右侧 1 处、C 在 H 左侧 √3 处，∠BAC=45°、∠HAD=30°；扇形 AEF 弧长 2π√3/8=2πr₁ 得 r₁=√3/8，扇形 AHG 得 r₂=√3/12，r₁-r₂=√3/24。第 15、16 两题的图左右并排在同一行，crop 会带入右侧第 16 题图",
+    "stemQuality": "verified"
+  },
+  "2023-16": {
+    "stem": "如图，∠BAC=90°，AB=AC=3√2.过点 C 作 CD⊥BC，延长 CB 到 E，使 BE=(1/3)CD，连接 AE，ED.若 ED=2AE，则 BE=____.（结果保留根号）",
+    "options": null,
+    "figure": true,
+    "crop": {"page": 3, "x0": 0.02, "x1": 0.99, "y0": 0.385, "y1": 0.668},
+    "answer": "√7+1",
+    "answerNote": "第 16 题图排在第 15、16 题题干之间（版面浮动图），与第 15 题图左右并排，crop 向上延伸至 0.393 以框入本图及“（第 16 题）”图注，故同时带入第 15 题图与图注；设 BE=x，CD=3x，由 ED=2AE 得 6x²-12x-36=0，x=1+√7",
+    "stemQuality": "verified"
+  },
+  "2023-17": {
+    "stem": "（5分）计算：|-2|-√4+3².",
+    "options": null,
+    "figure": false,
+    "crop": {"page": 3, "x0": 0.02, "x1": 0.99, "y0": 0.765, "y1": 0.827},
+    "answer": "见原卷",
+    "stemQuality": "verified"
+  },
+  "2023-18": {
+    "stem": "（5分）解不等式组：{2x+1>0, (x+1)/3>x-1}",
+    "options": null,
+    "figure": false,
+    "crop": {"page": 4, "x0": 0.02, "x1": 0.99, "y0": 0.001, "y1": 0.115},
+    "answer": "见原卷",
+    "stemQuality": "verified"
+  },
+  "2023-19": {
+    "stem": "（6分）先化简，再求值：(a-1)/(a-2)·(a²-4)/(a²-2a+1)-2/(a-1)，其中 a=1/2.",
+    "options": null,
+    "figure": false,
+    "crop": {"page": 4, "x0": 0.02, "x1": 0.99, "y0": 0.277, "y1": 0.358},
+    "answer": "见原卷",
+    "answerNote": "化简得 a/(a-1)，代入 a=1/2 得 -1（供核对，answer 仍按规范写“见原卷”）",
+    "stemQuality": "verified"
+  }
+}

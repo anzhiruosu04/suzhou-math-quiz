@@ -1,0 +1,53 @@
+# 苏州中考数学 · 在线刷题
+
+2022–2026 年苏州市中考数学真题（135 题）的静态刷题站。纯前端、无后端，进度存在浏览器 localStorage，可直接部署到 GitHub Pages。
+
+线上地址：https://anzhiruosu04.github.io/suzhou-math-quiz/
+
+## 功能
+
+- **按考点练习**：17 个考点（T01–T18，缺 T14）分组，按年份 / 题型 / 随机 / 未做 / 错题 / 收藏组卷。
+- **题库浏览**：关键词 + 年份 + 题型 + 考点筛选，点题即可单独练。
+- **整卷模拟**：按年份 27 题、130 分、120 分钟倒计时；选择填空自动判分，解答题交卷后自评；成绩入库。
+- **错题本 / 统计**：正确率、考点掌握、近 5 周练习热力、模考记录。
+- **原卷扫描件**：每年 8 页试卷 + 6–8 页答案，可放大查看；2022 为数字版 PDF。
+- **进度导入导出**：JSON 备份/恢复，换设备不丢。
+
+## 判分方式
+
+| 题型 | 判分 |
+| --- | --- |
+| 选择题 | 选项字母比对 |
+| 填空题 | 文本规范化 + 数值等价（全角/半角、空格、√、π、°、分数与小数、上标） |
+| 解答题 | 不自动判分，对照参考答案自评；被判错时可「我其实写对了」改判 |
+
+公式统一用 Unicode 纯文本呈现（`√3/2`、`x²`、`10⁷`、`∠ABC`），每题附原卷裁剪图可核对，不使用 LaTeX 字体。
+
+## 目录
+
+```
+site/
+  src/             React 19 + TypeScript 源码
+    lib/core.ts    题库类型、判分、组卷、localStorage 进度
+    pages/         Home / Browse / Practice / Exam / Scan / Stats / Settings
+  data/curated/    人工校订后的题干（覆盖 OCR 文本）
+  public/          pages/（整页扫描 WebP）、crops/（单题裁剪 WebP）、pdf/（原卷）
+  src/data/questions.json   构建产物，由仓库根目录 tools/build_data.py 生成
+```
+
+## 本地开发
+
+```bash
+cd site
+npm install
+npm run dev        # http://localhost:5173
+npm run build      # 产物在 site/dist
+```
+
+## 部署
+
+推送到 `main` 后由 `.github/workflows/deploy.yml` 自动构建并发布到 GitHub Pages（Settings → Pages → Source 选 GitHub Actions）。
+
+## 说明
+
+题目与扫描件整理自公开的苏州中考真题资料，仅供个人学习使用；题面以原卷截图为准。发现错漏欢迎提 issue。
