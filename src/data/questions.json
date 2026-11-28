@@ -152,7 +152,7 @@
    "crop": null,
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 1,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -193,7 +193,7 @@
    "crop": null,
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 1,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -234,7 +234,7 @@
    "crop": null,
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 1,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -275,7 +275,7 @@
    "crop": null,
    "extras": [],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 2,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -316,7 +316,7 @@
    "crop": null,
    "extras": [],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 2,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -357,7 +357,7 @@
    "crop": null,
    "extras": [],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 3,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -398,7 +398,7 @@
    "crop": null,
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 4,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -439,7 +439,7 @@
    "crop": null,
    "extras": [],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 5,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -463,7 +463,7 @@
    "crop": null,
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 6,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -487,7 +487,7 @@
    "crop": null,
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 7,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -511,7 +511,7 @@
    "crop": null,
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 7,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -535,7 +535,7 @@
    "crop": null,
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 7,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -559,7 +559,7 @@
    "crop": null,
    "extras": [],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 8,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -583,7 +583,7 @@
    "crop": null,
    "extras": [],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 8,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -607,7 +607,7 @@
    "crop": null,
    "extras": [],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 10,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -631,7 +631,7 @@
    "crop": null,
    "extras": [],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 11,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -655,7 +655,7 @@
    "crop": null,
    "extras": [],
    "figure": false,
-   "pdfPage": 9,
+   "pdfPage": 13,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -679,7 +679,7 @@
    "crop": null,
    "extras": [],
    "figure": false,
-   "pdfPage": 9,
+   "pdfPage": 13,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -703,7 +703,7 @@
    "crop": null,
    "extras": [],
    "figure": false,
-   "pdfPage": 9,
+   "pdfPage": 13,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -727,7 +727,7 @@
    "crop": null,
    "extras": [],
    "figure": false,
-   "pdfPage": 9,
+   "pdfPage": 14,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -751,7 +751,7 @@
    "crop": null,
    "extras": [],
    "figure": true,
-   "pdfPage": 9,
+   "pdfPage": 14,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -775,7 +775,7 @@
    "crop": null,
    "extras": [],
    "figure": false,
-   "pdfPage": 9,
+   "pdfPage": 16,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -799,7 +799,7 @@
    "crop": null,
    "extras": [],
    "figure": true,
-   "pdfPage": 9,
+   "pdfPage": 17,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -823,7 +823,7 @@
    "crop": null,
    "extras": [],
    "figure": true,
-   "pdfPage": 9,
+   "pdfPage": 18,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -847,7 +847,7 @@
    "crop": null,
    "extras": [],
    "figure": false,
-   "pdfPage": 9,
+   "pdfPage": 22,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -871,7 +871,7 @@
    "crop": null,
    "extras": [],
    "figure": true,
-   "pdfPage": 9,
+   "pdfPage": 24,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -895,7 +895,7 @@
    "crop": null,
    "extras": [],
    "figure": true,
-   "pdfPage": 9,
+   "pdfPage": 28,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -946,7 +946,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 1,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -997,7 +997,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 1,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -1048,7 +1048,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 1,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -1099,7 +1099,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 1,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -1150,7 +1150,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 2,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -1201,7 +1201,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 2,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -1252,7 +1252,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 2,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -1303,7 +1303,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 2,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -1337,7 +1337,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 2,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -1371,7 +1371,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 2,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -1405,7 +1405,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 2,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -1439,7 +1439,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 2,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -1473,7 +1473,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 3,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -1507,7 +1507,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 3,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -1541,7 +1541,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 3,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -1575,7 +1575,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 3,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -1609,7 +1609,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": 9,
+   "pdfPage": 3,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -1643,7 +1643,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": 9,
+   "pdfPage": 4,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -1677,7 +1677,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": 9,
+   "pdfPage": 4,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -1711,7 +1711,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": 9,
+   "pdfPage": 4,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -1745,7 +1745,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": 9,
+   "pdfPage": 5,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -1779,7 +1779,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": 9,
+   "pdfPage": 5,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -1813,7 +1813,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": 9,
+   "pdfPage": 6,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -1847,7 +1847,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": 9,
+   "pdfPage": 6,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -1881,7 +1881,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": 9,
+   "pdfPage": 7,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -1915,7 +1915,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": 9,
+   "pdfPage": 7,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -1949,7 +1949,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": 9,
+   "pdfPage": 8,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -2000,7 +2000,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 1,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -2051,7 +2051,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 1,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -2102,7 +2102,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 1,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -2153,7 +2153,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 1,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -2204,7 +2204,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 1,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -2260,7 +2260,7 @@
     }
    ],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 2,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -2311,7 +2311,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 2,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -2362,7 +2362,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 2,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -2396,7 +2396,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 2,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -2430,7 +2430,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 2,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -2464,7 +2464,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 2,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -2498,7 +2498,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 2,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -2532,7 +2532,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 3,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -2566,7 +2566,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 3,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -2600,7 +2600,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 3,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -2634,7 +2634,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 3,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -2668,7 +2668,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": 9,
+   "pdfPage": 3,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -2702,7 +2702,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": 9,
+   "pdfPage": 3,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -2736,7 +2736,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": 9,
+   "pdfPage": 3,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -2770,7 +2770,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": 9,
+   "pdfPage": 4,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -2804,7 +2804,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": 9,
+   "pdfPage": 4,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -2838,7 +2838,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": 9,
+   "pdfPage": 5,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -2872,7 +2872,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": 9,
+   "pdfPage": 6,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -2906,7 +2906,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": 9,
+   "pdfPage": 6,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -2940,7 +2940,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": 9,
+   "pdfPage": 7,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -2974,7 +2974,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": 9,
+   "pdfPage": 7,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -3008,7 +3008,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": 9,
+   "pdfPage": 8,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -3059,7 +3059,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 1,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -3110,7 +3110,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 1,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -3161,7 +3161,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 1,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -3212,7 +3212,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 1,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -3263,7 +3263,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 2,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -3314,7 +3314,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 2,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -3365,7 +3365,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 2,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -3416,7 +3416,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 2,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -3445,12 +3445,12 @@
     "page": 2,
     "x0": 0.02,
     "x1": 0.99,
-    "y0": 0.78,
-    "y1": 0.808
+    "y0": 0.782,
+    "y1": 0.812
    },
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 2,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -3479,12 +3479,12 @@
     "page": 2,
     "x0": 0.02,
     "x1": 0.99,
-    "y0": 0.808,
-    "y1": 0.872
+    "y0": 0.81,
+    "y1": 0.874
    },
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 2,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -3513,12 +3513,12 @@
     "page": 2,
     "x0": 0.02,
     "x1": 0.99,
-    "y0": 0.872,
-    "y1": 0.902
+    "y0": 0.87,
+    "y1": 0.904
    },
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 2,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -3547,12 +3547,12 @@
     "page": 2,
     "x0": 0.02,
     "x1": 0.99,
-    "y0": 0.902,
+    "y0": 0.904,
     "y1": 0.958
    },
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 2,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -3586,7 +3586,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 3,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -3620,7 +3620,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 3,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -3650,11 +3650,11 @@
     "x0": 0.02,
     "x1": 0.99,
     "y0": 0.388,
-    "y1": 0.686
+    "y1": 0.695
    },
    "extras": [],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 3,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -3688,7 +3688,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 3,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -3722,7 +3722,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": 9,
+   "pdfPage": 3,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -3756,7 +3756,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": 9,
+   "pdfPage": 4,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -3790,7 +3790,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": 9,
+   "pdfPage": 4,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -3824,7 +3824,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": 9,
+   "pdfPage": 4,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -3858,7 +3858,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": 9,
+   "pdfPage": 4,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -3892,7 +3892,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": 9,
+   "pdfPage": 5,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -3926,7 +3926,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": 9,
+   "pdfPage": 5,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -3960,7 +3960,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": 9,
+   "pdfPage": 6,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -3994,7 +3994,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": 9,
+   "pdfPage": 7,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -4028,7 +4028,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": 9,
+   "pdfPage": 7,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -4062,7 +4062,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": 9,
+   "pdfPage": 8,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -4113,7 +4113,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 1,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -4164,7 +4164,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 1,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -4215,7 +4215,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 1,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -4266,7 +4266,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 1,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -4317,7 +4317,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 1,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -4368,7 +4368,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 1,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -4419,7 +4419,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 1,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -4470,7 +4470,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 2,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -4504,7 +4504,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 2,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -4538,7 +4538,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 2,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -4572,7 +4572,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 2,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -4606,7 +4606,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": null,
+   "pdfPage": 2,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -4640,7 +4640,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 2,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -4674,7 +4674,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 2,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -4708,7 +4708,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 3,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -4742,7 +4742,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": null,
+   "pdfPage": 3,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -4776,7 +4776,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": 9,
+   "pdfPage": 3,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -4810,7 +4810,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": 9,
+   "pdfPage": 3,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -4844,7 +4844,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": 9,
+   "pdfPage": 3,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -4878,7 +4878,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": 9,
+   "pdfPage": 4,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -4912,7 +4912,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": 9,
+   "pdfPage": 4,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -4946,7 +4946,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": 9,
+   "pdfPage": 4,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -4980,7 +4980,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": 9,
+   "pdfPage": 5,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -5014,7 +5014,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": 9,
+   "pdfPage": 5,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -5048,7 +5048,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": 9,
+   "pdfPage": 6,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -5082,7 +5082,7 @@
    },
    "extras": [],
    "figure": true,
-   "pdfPage": 9,
+   "pdfPage": 7,
    "curated": true,
    "stemQuality": "verified"
   },
@@ -5116,7 +5116,7 @@
    },
    "extras": [],
    "figure": false,
-   "pdfPage": 9,
+   "pdfPage": 8,
    "curated": true,
    "stemQuality": "verified"
   }

@@ -549,5 +549,5 @@ export function pageSrc(q: Question): string | null {
 
 export function pdfHref(q: Question): string | null {
   if (!q.pdfPage) return null
-  return `pdf/${q.year}苏州中考数学.pdf#page=${q.pdfPage}`
+  return `pdf/${q.year}.pdf#page=${q.pdfPage}`
 }

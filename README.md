@@ -30,10 +30,12 @@ site/
   src/             React 19 + TypeScript 源码
     lib/core.ts    题库类型、判分、组卷、localStorage 进度
     pages/         Home / Browse / Practice / Exam / Scan / Stats / Settings
-  data/curated/    人工校订后的题干（覆盖 OCR 文本）
+  data/curated/    人工校订后的题干（覆盖 OCR 文本，改题改这里）
   public/          pages/（整页扫描 WebP）、crops/（单题裁剪 WebP）、pdf/（原卷）
-  src/data/questions.json   构建产物，由仓库根目录 tools/build_data.py 生成
+  src/data/questions.json   题库数据（由本地题库仓库的 tools/build_data.py 生成）
 ```
+
+题目原始素材（Markdown 题目卡片、`附件/` 扫描图、`原卷/` PDF）和生成脚本 `build_data.py` / `build_assets.py` 放在本地题库仓库里，不随站点发布；站点仓库只保留生成好的 `data/curated/*.json`、`src/data/questions.json` 与 `public/` 资源，单独 clone 下来也能直接 `npm run build`。
 
 ## 本地开发
 
@@ -53,16 +55,22 @@ npm test           # 判分 / 进度状态机 / 全部路由 SSR 渲染
 
 ## 部署
 
-线上站点部署在 `gh-pages` 分支（Pages → Source: Deploy from a branch → `gh-pages` / root）：
+站点是纯静态页面（无后端），`main` 放源码与题库数据，`gh-pages` 放构建产物，GitHub Pages 从 `gh-pages` 分支的根目录发布。
 
 ```bash
 cd site
-npm run build
-# 把 site/dist 推到 gh-pages 分支（仓库根目录 tools/publish.py 会自动完成构建 + 推送）
-python ../tools/publish.py
+npm run build                     # 产物在 site/dist
+python ../tools/publish.py        # 构建 → 同步 dist → 提交并强推 gh-pages（本地题库仓库里的脚本）
 ```
 
-`main` 分支只放源码与题库数据，`gh-pages` 分支放构建产物。两者都由同一套源码生成：改完题目后先在根目录跑 `python tools/build_data.py` 重新生成 `site/src/data/questions.json`，再执行上面的发布命令。
+改了题目就重新生成一次 `src/data/questions.json`（在本地题库仓库跑 `python tools/build_data.py`），再发布。
+
+## 已知限制
+
+- 2022 年原卷是矢量 PDF（无扫描页图），所以 2022 的题目不显示逐题裁剪图，只用文字题面 + 「原卷 PDF 第 N 页」链接；
+- 55 道解答题的参考答案写的是「见原卷解析」，交卷后按 0 / 部分 / 满分自评计分；
+- 少数图形题的原图会带上旁边那道题的图（扫描件里两题图并排），已在题目里注明；
+- 等价但不同形的代数式（如 `a²+ab` 与 `a(a+b)`）判分判不出等价，界面提供「我其实写对了」改判。
 
 
 ## 说明
