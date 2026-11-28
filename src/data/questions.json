@@ -149,7 +149,13 @@
    },
    "answerNote": "",
    "image": null,
-   "crop": null,
+   "crop": {
+    "page": 1,
+    "x0": 0.1374,
+    "x1": 0.869,
+    "y0": 0.2019,
+    "y1": 0.2484
+   },
    "extras": [],
    "figure": false,
    "pdfPage": 1,
@@ -190,7 +196,13 @@
    },
    "answerNote": "",
    "image": null,
-   "crop": null,
+   "crop": {
+    "page": 1,
+    "x0": 0.1374,
+    "x1": 0.869,
+    "y0": 0.4445,
+    "y1": 0.5445
+   },
    "extras": [],
    "figure": false,
    "pdfPage": 1,
@@ -231,7 +243,13 @@
    },
    "answerNote": "",
    "image": null,
-   "crop": null,
+   "crop": {
+    "page": 1,
+    "x0": 0.1374,
+    "x1": 0.869,
+    "y0": 0.7661,
+    "y1": 0.8586
+   },
    "extras": [],
    "figure": false,
    "pdfPage": 1,
@@ -272,7 +290,13 @@
    },
    "answerNote": "",
    "image": null,
-   "crop": null,
+   "crop": {
+    "page": 2,
+    "x0": 0.1374,
+    "x1": 0.8634,
+    "y0": 0.3734,
+    "y1": 0.6437
+   },
    "extras": [],
    "figure": true,
    "pdfPage": 2,
@@ -313,8 +337,19 @@
    },
    "answerNote": "",
    "image": null,
-   "crop": null,
-   "extras": [],
+   "crop": {
+    "page": 2,
+    "x0": 0.1374,
+    "x1": 0.8634,
+    "y0": 0.8491,
+    "y1": 0.8728
+   },
+   "extras": [
+    {
+     "src": "crops/2022-05-2.webp",
+     "note": "题干/选项续页"
+    }
+   ],
    "figure": true,
    "pdfPage": 2,
    "curated": true,
@@ -354,7 +389,13 @@
    },
    "answerNote": "",
    "image": null,
-   "crop": null,
+   "crop": {
+    "page": 3,
+    "x0": 0.1374,
+    "x1": 0.8633,
+    "y0": 0.5139,
+    "y1": 0.8199
+   },
    "extras": [],
    "figure": true,
    "pdfPage": 3,
@@ -395,7 +436,13 @@
    },
    "answerNote": "",
    "image": null,
-   "crop": null,
+   "crop": {
+    "page": 4,
+    "x0": 0.1374,
+    "x1": 0.8718,
+    "y0": 0.3113,
+    "y1": 0.5461
+   },
    "extras": [],
    "figure": false,
    "pdfPage": 4,
@@ -436,7 +483,13 @@
    },
    "answerNote": "",
    "image": null,
-   "crop": null,
+   "crop": {
+    "page": 5,
+    "x0": 0.1374,
+    "x1": 0.8632,
+    "y0": 0.083,
+    "y1": 0.4239
+   },
    "extras": [],
    "figure": true,
    "pdfPage": 5,
@@ -460,7 +513,13 @@
    },
    "answerNote": "",
    "image": null,
-   "crop": null,
+   "crop": {
+    "page": 6,
+    "x0": 0.1375,
+    "x1": 0.8672,
+    "y0": 0.6767,
+    "y1": 0.7012
+   },
    "extras": [],
    "figure": false,
    "pdfPage": 6,
@@ -484,7 +543,13 @@
    },
    "answerNote": "",
    "image": null,
-   "crop": null,
+   "crop": {
+    "page": 7,
+    "x0": 0.1379,
+    "x1": 0.8633,
+    "y0": 0.1073,
+    "y1": 0.1345
+   },
    "extras": [],
    "figure": false,
    "pdfPage": 7,
@@ -508,7 +573,13 @@
    },
    "answerNote": "",
    "image": null,
-   "crop": null,
+   "crop": {
+    "page": 7,
+    "x0": 0.1379,
+    "x1": 0.8633,
+    "y0": 0.3423,
+    "y1": 0.3862
+   },
    "extras": [],
    "figure": false,
    "pdfPage": 7,
@@ -532,7 +603,13 @@
    },
    "answerNote": "",
    "image": null,
-   "crop": null,
+   "crop": {
+    "page": 7,
+    "x0": 0.1379,
+    "x1": 0.8633,
+    "y0": 0.5563,
+    "y1": 0.6047
+   },
    "extras": [],
    "figure": false,
    "pdfPage": 7,
@@ -556,7 +633,13 @@
    },
    "answerNote": "",
    "image": null,
-   "crop": null,
+   "crop": {
+    "page": 8,
+    "x0": 0.1372,
+    "x1": 0.8634,
+    "y0": 0.0825,
+    "y1": 0.1317
+   },
    "extras": [],
    "figure": true,
    "pdfPage": 8,
@@ -580,8 +663,19 @@
    },
    "answerNote": "",
    "image": null,
-   "crop": null,
-   "extras": [],
+   "crop": {
+    "page": 8,
+    "x0": 0.1372,
+    "x1": 0.8634,
+    "y0": 0.4091,
+    "y1": 0.9119
+   },
+   "extras": [
+    {
+     "src": "crops/2022-14-2.webp",
+     "note": "题干/选项续页"
+    }
+   ],
    "figure": true,
    "pdfPage": 8,
    "curated": true,
@@ -604,7 +698,13 @@
    },
    "answerNote": "",
    "image": null,
-   "crop": null,
+   "crop": {
+    "page": 10,
+    "x0": 0.1358,
+    "x1": 0.8633,
+    "y0": 0.3473,
+    "y1": 0.4207
+   },
    "extras": [],
    "figure": true,
    "pdfPage": 10,
@@ -628,7 +728,13 @@
    },
    "answerNote": "索引该题答案标为「待核对（原卷解析）」；原卷解析版给出 3/5，且按 AB=2a、BC=3a 推导（B′N=5a/3、DE=3a/4、AM=a）可独立验证，故取 3/5。",
    "image": null,
-   "crop": null,
+   "crop": {
+    "page": 11,
+    "x0": 0.1378,
+    "x1": 0.8632,
+    "y0": 0.0837,
+    "y1": 0.2535
+   },
    "extras": [],
    "figure": true,
    "pdfPage": 11,
@@ -652,7 +758,13 @@
    },
    "answerNote": "",
    "image": null,
-   "crop": null,
+   "crop": {
+    "page": 13,
+    "x0": 0.1378,
+    "x1": 0.8633,
+    "y0": 0.1113,
+    "y1": 0.1483
+   },
    "extras": [],
    "figure": false,
    "pdfPage": 13,
@@ -676,7 +788,13 @@
    },
    "answerNote": "",
    "image": null,
-   "crop": null,
+   "crop": {
+    "page": 13,
+    "x0": 0.1378,
+    "x1": 0.8633,
+    "y0": 0.2971,
+    "y1": 0.3393
+   },
    "extras": [],
    "figure": false,
    "pdfPage": 13,
@@ -700,7 +818,13 @@
    },
    "answerNote": "",
    "image": null,
-   "crop": null,
+   "crop": {
+    "page": 13,
+    "x0": 0.1378,
+    "x1": 0.8633,
+    "y0": 0.6031,
+    "y1": 0.6511
+   },
    "extras": [],
    "figure": false,
    "pdfPage": 13,
@@ -724,7 +848,13 @@
    },
    "answerNote": "",
    "image": null,
-   "crop": null,
+   "crop": {
+    "page": 14,
+    "x0": 0.1376,
+    "x1": 0.8634,
+    "y0": 0.2238,
+    "y1": 0.3205
+   },
    "extras": [],
    "figure": false,
    "pdfPage": 14,
@@ -748,8 +878,19 @@
    },
    "answerNote": "",
    "image": null,
-   "crop": null,
-   "extras": [],
+   "crop": {
+    "page": 14,
+    "x0": 0.1376,
+    "x1": 0.8634,
+    "y0": 0.8854,
+    "y1": 0.9091
+   },
+   "extras": [
+    {
+     "src": "crops/2022-21-2.webp",
+     "note": "题干/选项续页"
+    }
+   ],
    "figure": true,
    "pdfPage": 14,
    "curated": true,
@@ -772,7 +913,13 @@
    },
    "answerNote": "",
    "image": null,
-   "crop": null,
+   "crop": {
+    "page": 16,
+    "x0": 0.1376,
+    "x1": 0.8715,
+    "y0": 0.0817,
+    "y1": 0.5771
+   },
    "extras": [],
    "figure": false,
    "pdfPage": 16,
@@ -796,7 +943,13 @@
    },
    "answerNote": "",
    "image": null,
-   "crop": null,
+   "crop": {
+    "page": 17,
+    "x0": 0.1376,
+    "x1": 0.8634,
+    "y0": 0.322,
+    "y1": 0.6611
+   },
    "extras": [],
    "figure": true,
    "pdfPage": 17,
@@ -820,8 +973,19 @@
    },
    "answerNote": "",
    "image": null,
-   "crop": null,
-   "extras": [],
+   "crop": {
+    "page": 18,
+    "x0": 0.1376,
+    "x1": 0.8634,
+    "y0": 0.7961,
+    "y1": 0.846
+   },
+   "extras": [
+    {
+     "src": "crops/2022-24-2.webp",
+     "note": "题干/选项续页"
+    }
+   ],
    "figure": true,
    "pdfPage": 18,
    "curated": true,
@@ -844,8 +1008,19 @@
    },
    "answerNote": "",
    "image": null,
-   "crop": null,
-   "extras": [],
+   "crop": {
+    "page": 22,
+    "x0": 0.1376,
+    "x1": 0.8633,
+    "y0": 0.7942,
+    "y1": 0.8718
+   },
+   "extras": [
+    {
+     "src": "crops/2022-25-2.webp",
+     "note": "题干/选项续页"
+    }
+   ],
    "figure": false,
    "pdfPage": 22,
    "curated": true,
@@ -868,7 +1043,13 @@
    },
    "answerNote": "",
    "image": null,
-   "crop": null,
+   "crop": {
+    "page": 24,
+    "x0": 0.1368,
+    "x1": 0.8719,
+    "y0": 0.2754,
+    "y1": 0.6721
+   },
    "extras": [],
    "figure": true,
    "pdfPage": 24,
@@ -892,8 +1073,19 @@
    },
    "answerNote": "",
    "image": null,
-   "crop": null,
-   "extras": [],
+   "crop": {
+    "page": 28,
+    "x0": 0.1376,
+    "x1": 0.8633,
+    "y0": 0.5619,
+    "y1": 0.9029
+   },
+   "extras": [
+    {
+     "src": "crops/2022-27-2.webp",
+     "note": "题干/选项续页"
+    }
+   ],
    "figure": true,
    "pdfPage": 28,
    "curated": true,
